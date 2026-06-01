@@ -1,0 +1,3980 @@
+at > /home/claude/index.html << 'HTMLEOF'
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product Management — Manual Profesional</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,400;0,600;1,300&family=DM+Sans:wght@300;400;500&family=JetBrains+Mono:wght@400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="progress-bar"></div>
+
+    <button id="sidebar-toggle" onclick="toggleSidebar()" aria-label="Menú">
+      ☰
+    </button>
+
+    <nav id="sidebar">
+      <div id="sidebar-header">
+        <span class="logo">PM Handbook</span>
+        <span class="tagline">Manual Profesional</span>
+      </div>
+      <div id="sidebar-nav">
+        <div class="nav-section-title">Inicio</div>
+        <a class="nav-item active" onclick="showSection('home')"
+          ><span class="num">00</span> Presentación</a
+        >
+        <div class="nav-section-title">Fundamentos</div>
+        <a class="nav-item" onclick="showSection('m01')"
+          ><span class="num">01</span> ¿Qué es un PM?</a
+        >
+        <a class="nav-item" onclick="showSection('m02')"
+          ><span class="num">02</span> El producto digital</a
+        >
+        <a class="nav-item" onclick="showSection('m03')"
+          ><span class="num">03</span> Estrategia de producto</a
+        >
+        <div class="nav-section-title">Descubrimiento</div>
+        <a class="nav-item" onclick="showSection('m04')"
+          ><span class="num">04</span> Research y usuarios</a
+        >
+        <a class="nav-item" onclick="showSection('m05')"
+          ><span class="num">05</span> Definición del problema</a
+        >
+        <a class="nav-item" onclick="showSection('m06')"
+          ><span class="num">06</span> Ideación y solución</a
+        >
+        <div class="nav-section-title">Priorización</div>
+        <a class="nav-item" onclick="showSection('m07')"
+          ><span class="num">07</span> Frameworks de priorización</a
+        >
+        <a class="nav-item" onclick="showSection('m08')"
+          ><span class="num">08</span> Roadmap de producto</a
+        >
+        <div class="nav-section-title">Ejecución</div>
+        <a class="nav-item" onclick="showSection('m09')"
+          ><span class="num">09</span> Metodologías ágiles</a
+        >
+        <a class="nav-item" onclick="showSection('m10')"
+          ><span class="num">10</span> Métricas y OKRs</a
+        >
+        <a class="nav-item" onclick="showSection('m11')"
+          ><span class="num">11</span> Go-to-Market</a
+        >
+        <div class="nav-section-title">Liderazgo</div>
+        <a class="nav-item" onclick="showSection('m12')"
+          ><span class="num">12</span> Stakeholders y comunicación</a
+        >
+        <a class="nav-item" onclick="showSection('m13')"
+          ><span class="num">13</span> Liderazgo sin autoridad</a
+        >
+        <div class="nav-section-title">Proyecto Final</div>
+        <a class="nav-item" onclick="showSection('proyecto')"
+          ><span class="num">14</span> Caso integrador</a
+        >
+        <a class="nav-item" onclick="showSection('entrevista')"
+          ><span class="num">15</span> Simulador de entrevista</a
+        >
+      </div>
+    </nav>
+
+    <main id="main">
+      <div id="content">
+        <!-- HOME -->
+        <section class="section active" id="home">
+          <div class="hero">
+            <span class="badge">Manual profesional · 2024</span>
+            <h1>Product Management<br /><em>Handbook</em></h1>
+            <p>
+              Una guía integral para formar Product Managers profesionales.
+              Desde los fundamentos conceptuales hasta la ejecución táctica,
+              este manual combina rigor académico con aplicación práctica
+              inmediata.
+            </p>
+            <div class="hero-meta">
+              <div class="hero-meta-item">
+                <strong>13 módulos</strong> de contenido
+              </div>
+              <div class="hero-meta-item">
+                <strong>Nivel:</strong> Fundacional → Avanzado
+              </div>
+              <div class="hero-meta-item">
+                <strong>Incluye</strong> casos prácticos y simulador
+              </div>
+            </div>
+          </div>
+
+          <h3>Índice de módulos</h3>
+          <div class="toc-grid">
+            <a class="toc-card" onclick="showSection('m01')"
+              ><span class="mod-num">01</span
+              ><span class="mod-name">El rol del Product Manager</span></a
+            >
+            <a class="toc-card" onclick="showSection('m02')"
+              ><span class="mod-num">02</span
+              ><span class="mod-name">El producto digital</span></a
+            >
+            <a class="toc-card" onclick="showSection('m03')"
+              ><span class="mod-num">03</span
+              ><span class="mod-name">Estrategia de producto</span></a
+            >
+            <a class="toc-card" onclick="showSection('m04')"
+              ><span class="mod-num">04</span
+              ><span class="mod-name"
+                >Research y comprensión del usuario</span
+              ></a
+            >
+            <a class="toc-card" onclick="showSection('m05')"
+              ><span class="mod-num">05</span
+              ><span class="mod-name">Definición del problema</span></a
+            >
+            <a class="toc-card" onclick="showSection('m06')"
+              ><span class="mod-num">06</span
+              ><span class="mod-name">Ideación y solución</span></a
+            >
+            <a class="toc-card" onclick="showSection('m07')"
+              ><span class="mod-num">07</span
+              ><span class="mod-name">Frameworks de priorización</span></a
+            >
+            <a class="toc-card" onclick="showSection('m08')"
+              ><span class="mod-num">08</span
+              ><span class="mod-name">Roadmap de producto</span></a
+            >
+            <a class="toc-card" onclick="showSection('m09')"
+              ><span class="mod-num">09</span
+              ><span class="mod-name">Metodologías ágiles</span></a
+            >
+            <a class="toc-card" onclick="showSection('m10')"
+              ><span class="mod-num">10</span
+              ><span class="mod-name">Métricas y OKRs</span></a
+            >
+            <a class="toc-card" onclick="showSection('m11')"
+              ><span class="mod-num">11</span
+              ><span class="mod-name">Go-to-Market y lanzamiento</span></a
+            >
+            <a class="toc-card" onclick="showSection('m12')"
+              ><span class="mod-num">12</span
+              ><span class="mod-name">Stakeholders y comunicación</span></a
+            >
+            <a class="toc-card" onclick="showSection('m13')"
+              ><span class="mod-num">13</span
+              ><span class="mod-name">Liderazgo sin autoridad</span></a
+            >
+            <a class="toc-card" onclick="showSection('proyecto')"
+              ><span class="mod-num">14</span
+              ><span class="mod-name">Proyecto integrador</span></a
+            >
+            <a class="toc-card" onclick="showSection('entrevista')"
+              ><span class="mod-num">15</span
+              ><span class="mod-name">Simulador de entrevista</span></a
+            >
+          </div>
+
+          <hr class="divider" />
+          <h3>Cómo usar este manual</h3>
+          <p>
+            Este handbook está diseñado para una progresión pedagógica
+            específica. Cada módulo construye sobre el anterior: los primeros
+            tres establecen el marco conceptual y estratégico; los módulos
+            cuatro a seis desarrollan las competencias de descubrimiento; los
+            módulos siete y ocho abordan la priorización y planificación; los
+            módulos nueve a once cubren la ejecución; y los módulos finales
+            desarrollan las habilidades de liderazgo y comunicación.
+          </p>
+          <p>
+            Se recomienda completar los ejercicios de cada módulo antes de
+            avanzar al siguiente. El proyecto integrador al final está diseñado
+            para aplicar todos los conceptos de forma simultánea y coherente.
+          </p>
+        </section>
+
+        <!-- MÓDULO 01 -->
+        <section class="section" id="m01">
+          <h1 class="section-title">El rol del Product Manager</h1>
+          <p class="section-sub">
+            Comprensión profunda de quién es el PM, qué hace, cómo se diferencia
+            de otros roles y cuál es su valor estratégico dentro de una
+            organización de producto.
+          </p>
+
+          <h2>Introducción</h2>
+          <p>
+            El Product Manager ocupa una posición singular en las organizaciones
+            de tecnología contemporáneas: es simultáneamente estratega,
+            investigador, comunicador, analista y líder sin autoridad formal.
+            Este módulo establece las bases conceptuales del rol antes de entrar
+            en las herramientas y métodos específicos. Comprender con precisión
+            qué es —y qué no es— un PM es fundamental para ejercer el rol con
+            efectividad y para evitar los malentendidos que generan disfunción
+            en los equipos de producto.
+          </p>
+
+          <h2>¿Qué es un Product Manager?</h2>
+          <div class="definition">
+            <div class="def-label">Definición</div>
+            <p>
+              Un Product Manager es el responsable de definir
+              <strong>por qué</strong> se construye un producto,
+              <strong>para quién</strong> se construye y
+              <strong>qué</strong> problema resuelve. Es el punto de
+              convergencia entre los objetivos del negocio, las necesidades del
+              usuario y las capacidades técnicas del equipo.
+            </p>
+          </div>
+
+          <p>
+            A diferencia de un jefe de proyecto —que gestiona plazos, recursos y
+            entregables— el PM gestiona el <em>valor</em>. Su pregunta
+            fundamental no es "¿cómo lo construimos?" sino "¿deberíamos
+            construirlo?". Esta distinción, aparentemente sutil, define toda la
+            filosofía del rol.
+          </p>
+          <p>
+            Marty Cagan, en su obra seminal <em>Inspired</em>, describe al PM
+            como "la voz del cliente dentro del equipo de ingeniería y la voz
+            del negocio dentro del equipo de producto". Esta doble articulación
+            —hacia dentro y hacia fuera— captura la esencia de la función mejor
+            que cualquier lista de responsabilidades.
+          </p>
+
+          <h3>El PM como CEO del producto</h3>
+          <p>
+            La metáfora del "mini-CEO" es frecuente en la industria y es útil
+            con matices importantes. Como el CEO de una empresa, el PM es
+            responsable del éxito de su producto y toma decisiones que afectan a
+            múltiples stakeholders. Sin embargo, a diferencia del CEO, el PM no
+            tiene autoridad jerárquica sobre el equipo: no puede ordenar, sólo
+            puede persuadir, inspirar y alinear. Esto convierte la influencia en
+            su principal herramienta de trabajo.
+          </p>
+
+          <h2>Responsabilidades del PM</h2>
+          <h4>Responsabilidades estratégicas</h4>
+          <ul>
+            <li>Definir y articular la visión de largo plazo del producto</li>
+            <li>
+              Identificar oportunidades de mercado y nuevos segmentos de
+              usuarios
+            </li>
+            <li>
+              Alinear la estrategia de producto con los objetivos del negocio
+            </li>
+            <li>
+              Tomar decisiones sobre el alcance y priorización de
+              funcionalidades
+            </li>
+            <li>Definir métricas de éxito y monitorear resultados</li>
+          </ul>
+          <h4>Responsabilidades tácticas</h4>
+          <ul>
+            <li>Escribir y mantener el backlog de producto</li>
+            <li>
+              Colaborar con diseño en la definición de experiencias de usuario
+            </li>
+            <li>
+              Trabajar con ingeniería para clarificar requerimientos y
+              resolución de ambigüedades
+            </li>
+            <li>
+              Facilitar ceremonias ágiles y asegurar el ritmo de entrega del
+              equipo
+            </li>
+            <li>Comunicar estado, riesgos y decisiones a los stakeholders</li>
+          </ul>
+
+          <h2>Tipos de Product Manager</h2>
+          <div class="key-concepts-grid">
+            <div class="concept-card">
+              <div class="concept-name">PM de plataforma</div>
+              <p>
+                Gestiona la infraestructura técnica y las APIs que otros equipos
+                consumen. Requiere mayor sensibilidad técnica y el "cliente" es
+                interno.
+              </p>
+            </div>
+            <div class="concept-card">
+              <div class="concept-name">PM de crecimiento</div>
+              <p>
+                Foco en adquisición, activación, retención y referidos. Trabaja
+                con datos y experimentación de forma intensiva.
+              </p>
+            </div>
+            <div class="concept-card">
+              <div class="concept-name">PM de consumidor</div>
+              <p>
+                Diseña experiencias para millones de usuarios finales. Balance
+                entre intuición de usuario y análisis de datos a escala.
+              </p>
+            </div>
+            <div class="concept-card">
+              <div class="concept-name">PM de B2B/Enterprise</div>
+              <p>
+                Gestiona productos para empresas. Mayor énfasis en cycles de
+                ventas, customización y satisfacción de cuentas clave.
+              </p>
+            </div>
+            <div class="concept-card">
+              <div class="concept-name">PM técnico</div>
+              <p>
+                Background de ingeniería. Trabaja en productos de
+                infraestructura, APIs y herramientas para desarrolladores.
+              </p>
+            </div>
+            <div class="concept-card">
+              <div class="concept-name">CPO / Director de PM</div>
+              <p>
+                Gestiona equipos de PMs. Su producto es la organización misma de
+                producto y la cultura de toma de decisiones.
+              </p>
+            </div>
+          </div>
+
+          <h2>El PM en el triángulo de producto</h2>
+          <p>
+            La forma más útil de entender la posición del PM es a través del
+            triángulo que articula tres disciplinas:
+          </p>
+          <div class="framework-box">
+            <div class="fw-label">Framework</div>
+            <h4>El triángulo Negocio–Usuario–Tecnología</h4>
+            <p>
+              <strong>Negocio:</strong> ¿Cómo genera valor económico el
+              producto? ¿Cuál es el modelo de monetización? ¿Cómo se alinea con
+              los objetivos financieros de la empresa?
+            </p>
+            <p>
+              <strong>Usuario:</strong> ¿Qué problema real tiene el usuario?
+              ¿Qué necesidades no satisfechas existen? ¿Cómo experimenta el
+              usuario el producto?
+            </p>
+            <p>
+              <strong>Tecnología:</strong> ¿Qué es técnicamente posible? ¿Cuáles
+              son las restricciones y las oportunidades que habilita la
+              tecnología disponible?
+            </p>
+            <p>
+              El PM vive en la intersección de estos tres vértices. Un gran PM
+              no es experto en los tres, pero comprende lo suficiente de cada
+              uno para hacer preguntas inteligentes, tomar decisiones
+              fundamentadas y comunicarse efectivamente con cada disciplina.
+            </p>
+          </div>
+
+          <h2>Habilidades del PM efectivo</h2>
+          <h4>Habilidades cognitivas</h4>
+          <ul>
+            <li>
+              <strong>Pensamiento estructurado:</strong> capacidad de
+              descomponer problemas complejos en componentes manejables
+            </li>
+            <li>
+              <strong>Razonamiento con datos:</strong> interpretar métricas,
+              identificar patrones y sacar conclusiones con incertidumbre
+              parcial
+            </li>
+            <li>
+              <strong>Pensamiento sistémico:</strong> comprender cómo los
+              cambios en una parte del sistema afectan al resto
+            </li>
+            <li>
+              <strong>Curiosidad intelectual:</strong> disposición a cuestionar
+              supuestos y buscar comprensión profunda
+            </li>
+          </ul>
+          <h4>Habilidades interpersonales</h4>
+          <ul>
+            <li>
+              <strong>Comunicación escrita:</strong> redactar con claridad para
+              audiencias diversas (técnicas, ejecutivas, comerciales)
+            </li>
+            <li>
+              <strong>Comunicación oral:</strong> presentar ideas, facilitar
+              conversaciones y negociar decisiones
+            </li>
+            <li>
+              <strong>Empatía:</strong> comprender perspectivas ajenas, tanto de
+              usuarios como de stakeholders internos
+            </li>
+            <li>
+              <strong>Influencia sin autoridad:</strong> movilizar a personas
+              que no le reportan jerárquicamente
+            </li>
+          </ul>
+
+          <h2>Lo que un PM no es</h2>
+          <div class="warning-box">
+            <div class="warn-label">
+              Errores frecuentes de identidad del rol
+            </div>
+            <p>
+              <strong>No es un jefe de proyecto:</strong> el PM no hace
+              seguimiento de tareas ni gestiona timelines. Eso lo hace el Scrum
+              Master o el Delivery Manager.
+            </p>
+            <p>
+              <strong>No es un diseñador:</strong> el PM colabora con diseño
+              pero no diseña. Definir "qué" no implica definir "cómo".
+            </p>
+            <p>
+              <strong>No es el dueño del backlog:</strong> gestionar un backlog
+              es una consecuencia del trabajo real del PM, no el trabajo en sí.
+            </p>
+            <p>
+              <strong>No es el representante del CEO:</strong> el PM representa
+              las necesidades del usuario. Cuando estas entran en conflicto con
+              los deseos del CEO, el PM debe articular esa tensión con datos y
+              evidencia.
+            </p>
+          </div>
+
+          <hr class="divider" />
+
+          <h3>Conceptos clave del módulo</h3>
+          <div class="tag-row">
+            <span class="tag">Product Manager</span>
+            <span class="tag">Triángulo negocio-usuario-tecnología</span>
+            <span class="tag">Influencia sin autoridad</span>
+            <span class="tag">Valor vs. entregables</span>
+            <span class="tag">Tipos de PM</span>
+            <span class="tag">Responsabilidades estratégicas</span>
+            <span class="tag">Responsabilidades tácticas</span>
+          </div>
+
+          <h3>Actividades de aprendizaje</h3>
+          <div class="exercise-box">
+            <div class="exercise-header" onclick="toggleExercise(this)">
+              <span class="exercise-tag tag-basic">Básico</span>
+              <span class="exercise-title"
+                >Mapa de responsabilidades del PM</span
+              >
+              <span class="exercise-toggle">▾</span>
+            </div>
+            <div class="exercise-content">
+              <p>
+                Toma tres empresas de tu entorno (pueden ser startups locales,
+                empresas donde conoces a alguien, o compañías públicas que
+                usas). Para cada una, intenta inferir:
+              </p>
+              <ul>
+                <li>
+                  ¿Cuál es el triángulo negocio-usuario-tecnología de su
+                  producto principal?
+                </li>
+                <li>¿Qué decisiones tomaría el PM en una semana típica?</li>
+                <li>¿Qué métricas serían las más importantes para su PM?</li>
+              </ul>
+            </div>
+          </div>
+          <div class="exercise-box">
+            <div class="exercise-header" onclick="toggleExercise(this)">
+              <span class="exercise-tag tag-intermediate">Intermedio</span>
+              <span class="exercise-title"
+                >Análisis de diferenciación de roles</span
+              >
+              <span class="exercise-toggle">▾</span>
+            </div>
+            <div class="exercise-content">
+              <p>
+                En una startup de 15 personas sin PM formal, las funciones de
+                producto están distribuidas entre el CEO (visión), el líder
+                técnico (backlog) y el diseñador (investigación de usuarios).
+              </p>
+              <ul>
+                <li>
+                  ¿Qué problemas genera esta distribución a medida que la
+                  empresa crece?
+                </li>
+                <li>¿Cuándo tiene sentido contratar al primer PM?</li>
+                <li>
+                  ¿Qué señales indicarían que la empresa ya necesita este rol?
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="exercise-box">
+            <div class="exercise-header" onclick="toggleExercise(this)">
+              <span class="exercise-tag tag-advanced">Avanzado</span>
+              <span class="exercise-title"
+                >Ejercicio de pensamiento de producto</span
+              >
+              <span class="exercise-toggle">▾</span>
+            </div>
+            <div class="exercise-content">
+              <p>
+                Eres PM de una aplicación de pagos con 500k usuarios activos
+                mensuales. El CEO te pide "agregar la función X que tiene el
+                competidor". El jefe de ingeniería dice que tomará 3 meses. El
+                diseñador cree que nadie la usará.
+              </p>
+              <ul>
+                <li>¿Cómo estructuras la conversación con el CEO?</li>
+                <li>
+                  ¿Qué información necesitarías antes de tomar la decisión?
+                </li>
+                <li>
+                  ¿Cómo balanceas la demanda del CEO con tu juicio de producto?
+                </li>
+                <li>
+                  ¿Cuál sería tu proceso para decidir si se construye o no?
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <h3>Preguntas de comprensión</h3>
+          <div class="question-list">
+            <div class="question-item">
+              <span class="question-num">Q01</span> ¿Por qué se dice que el PM
+              "gestiona valor" en lugar de "gestionar proyectos"?
+            </div>
+            <div class="question-item">
+              <span class="question-num">Q02</span> Explica con tus palabras la
+              metáfora del PM como "mini-CEO" y cuáles son sus limitaciones.
+            </div>
+            <div class="question-item">
+              <span class="question-num">Q03</span> ¿Cuál es la diferencia entre
+              las responsabilidades estratégicas y tácticas de un PM?
+            </div>
+            <div class="question-item">
+              <span class="question-num">Q04</span> ¿Por qué la influencia sin
+              autoridad es una habilidad crítica del PM?
+            </div>
+            <div class="question-item">
+              <span class="question-num">Q05</span> ¿En qué situaciones un PM de
+              consumidor y un PM de B2B tomarían decisiones radicalmente
+              distintas frente al mismo problema?
+            </div>
+            <div class="question-item">
+              <span class="question-num">Q06</span> ¿Cómo describirías el
+              triángulo negocio-usuario-tecnología para el producto de tu
+              elección?
+            </div>
+            <div class="question-item">
+              <span class="question-num">Q07</span> ¿Qué ocurre cuando los tres
+              vértices del triángulo están en conflicto?
+            </div>
+            <div class="question-item">
+              <span class="question-num">Q08</span> ¿Qué habilidades crees que
+              son las más difíciles de desarrollar para un nuevo PM y por qué?
+            </div>
+          </div>
+
+          <div class="checklist">
+            <div class="checklist-title">Checklist de dominio — Módulo 01</div>
+            <label class="checklist-item"
+              ><input type="checkbox" /> Puedo definir el rol del PM con mis
+              propias palabras en menos de 3 oraciones.</label
+            >
+            <label class="checklist-item"
+              ><input type="checkbox" /> Puedo distinguir el PM de: jefe de
+              proyecto, diseñador, y Scrum Master.</label
+            >
+            <label class="checklist-item"
+              ><input type="checkbox" /> Conozco al menos 4 tipos distintos de
+              PM y sus diferencias.</label
+            >
+            <label class="checklist-item"
+              ><input type="checkbox" /> Puedo aplicar el triángulo
+              negocio-usuario-tecnología a un producto real.</label
+            >
+            <label class="checklist-item"
+              ><input type="checkbox" /> Entiendo por qué el PM es un rol de
+              influencia y no de autoridad.</label
+            >
+            <label class="checklist-item"
+              ><input type="checkbox" /> Puedo listar las habilidades cognitivas
+              e interpersonales clave del PM.</label
+            >
+          </div>
+
+          <div class="summary-box">
+            <div class="sum-label">Resumen ejecutivo</div>
+            <p>
+              El Product Manager es el responsable del éxito de un producto
+              digital, entendiendo éxito como la creación de valor simultáneo
+              para el usuario y el negocio. Su posición en la intersección de
+              negocio, tecnología y usuario lo convierte en el principal
+              intérprete y articulador de la estrategia de producto. Sin
+              autoridad jerárquica formal, su principal herramienta es la
+              influencia: su capacidad de persuadir con evidencia, de alinear
+              con visión y de movilizar con propósito.
+            </p>
+            <p>
+              Existen múltiples tipos de PM —plataforma, crecimiento,
+              consumidor, B2B, técnico— cada uno con énfasis distintos, pero
+              todos comparten el mismo principio fundamental: decidir qué se
+              construye, para quién y por qué, con el objetivo de maximizar
+              valor de forma sostenible.
+            </p>
+          </div>
+
+          <div class="module-nav">
+            <div></div>
+            <button class="module-nav-btn next" onclick="showSection('m02')">
+              <div class="nav-dir">Siguiente módulo →</div>
+              <div class="nav-title">El producto digital</div>
+            </button>
+          </div>
+        </section>
+
+        <!-- MÓDULO 02 -->
+        <section class="section" id="m02">
+          <h1 class="section-title">El producto digital</h1>
+          <p class="section-sub">
+            Conceptualización del producto digital: qué es, cómo se estructura,
+            cómo se clasifica y cómo evoluciona a lo largo de su ciclo de vida.
+          </p>
+
+          <h2>¿Qué es un producto digital?</h2>
+          <div class="definition">
+            <div class="def-label">Definición</div>
+            <p>
+              Un producto digital es un artefacto de software —o un sistema de
+              software— diseñado para entregar valor recurrente a un segmento de
+              usuarios a través de una experiencia interactiva, generalmente en
+              red. A diferencia de un proyecto (entrega única) o un servicio
+              (ejecutado por personas), el producto escala su valor sin
+              incremento proporcional de costos.
+            </p>
+          </div>
+          <p>
+            La distinción entre producto, proyecto y servicio es más que
+            semántica: implica modelos de trabajo, métricas de éxito y
+            estructuras organizacionales radicalmente distintas. Una empresa que
+            opera como "fábrica de proyectos" —donde cada cliente recibe un
+            entregable a medida— no puede evolucionar hacia una organización de
+            producto sin transformar su cultura, procesos e incentivos.
+          </p>
+
+          <h2>Características diferenciadoras del producto digital</h2>
+          <ul>
+            <li>
+              <strong>Escalabilidad asimétrica:</strong> el costo marginal de
+              servir a un usuario adicional tiende a cero
+            </li>
+            <li>
+              <strong>Iterabilidad:</strong> el producto puede modificarse
+              después de entregado, a diferencia de un bien físico
+            </li>
+            <li>
+              <strong>Instrumentabilidad:</strong> cada interacción del usuario
+              genera datos que pueden informar decisiones futuras
+            </li>
+            <li>
+              <strong>Efectos de red:</strong> muchos productos digitales
+              aumentan su valor a medida que crean más usuarios
+            </li>
+            <li>
+              <strong>Distribución global:</strong> puede alcanzar cualquier
+              geografía sin fricción logística
+            </li>
+          </ul>
+
+          <h2>Taxonomía de productos digitales</h2>
+          <div class="key-concepts-grid">
+            <div class="concept-card">
+              <div class="concept-name">SaaS (Software as a Service)</div>
+              <p>
+                Software accesible vía web con modelo de suscripción. Ejemplos:
+                Notion, Slack, Salesforce. El PM gestiona la retención y
+                expansión de cuentas.
+              </p>
+            </div>
+            <div class="concept-card">
+              <div class="concept-name">Marketplace</div>
+              <p>
+                Plataforma que conecta oferta y demanda. Ejemplos: Airbnb,
+                Mercado Libre. El PM gestiona el equilibrio entre dos lados del
+                mercado.
+              </p>
+            </div>
+            <div class="concept-card">
+              <div class="concept-name">Consumer app</div>
+              <p>
+                Aplicación B2C a escala masiva. Ejemplos: Instagram, Spotify.
+                Foco en engagement, retención y crecimiento viral.
+              </p>
+            </div>
+            <div class="concept-card">
+              <div class="concept-name">Plataforma de desarrolladores</div>
+              <p>
+                APIs, SDKs y herramientas para otros equipos técnicos. El
+                usuario es un desarrollador. Ejemplos: Stripe API, Twilio.
+              </p>
+            </div>
+            <div class="concept-card">
+              <div class="concept-name">Producto interno</div>
+              <p>
+                Herramientas usadas por empleados de la propia empresa. El PM
+                debe balancear eficiencia operativa con experiencia del usuario
+                interno.
+              </p>
+            </div>
+            <div class="concept-card">
+              <div class="concept-name">Producto embebido</div>
+              <p>
+                Software integrado en hardware o en otro producto. Requiere
+                coordinación estrecha con restricciones físicas y ciclos de
+                lanzamiento más largos.
+              </p>
+            </div>
+          </div>
+
+          <h2>El ciclo de vida del producto</h2>
+          <p>
+            Todo producto digital transita por fases que determinan las
+            prioridades del PM en cada momento:
+          </p>
+          <div class="framework-box">
+            <div class="fw-label">Framework — Ciclo de vida</div>
+            <h4>Fases del ciclo de vida del producto</h4>
+            <p>
+              <strong>Discovery / Exploración:</strong> validación del problema
+              y la oportunidad de mercado. La pregunta central es ¿existe un
+              problema real y suficientemente grande? El PM invierte tiempo en
+              investigación y experimentos de mínimo esfuerzo.
+            </p>
+            <p>
+              <strong>MVP / Nacimiento:</strong> primera versión con la
+              hipótesis mínima validada. El foco es aprender rápido y conseguir
+              los primeros usuarios. La velocidad de aprendizaje supera a la
+              calidad del producto.
+            </p>
+            <p>
+              <strong>Crecimiento:</strong> el product-market fit ha sido
+              encontrado. El PM prioriza la eliminación de fricción para crecer.
+              Adquisición, activación y retención dominan la agenda.
+            </p>
+            <p>
+              <strong>Madurez:</strong> el crecimiento se desacelera. El foco se
+              mueve hacia la monetización optimizada, la expansión a nuevos
+              segmentos y la defensa de la posición competitiva.
+            </p>
+            <p>
+              <strong>Declive / Transformación:</strong> el mercado se mueve. El
+              PM evalúa si invertir en transformación del producto o gestionar
+              una retirada ordenada redirigiendo recursos a nuevas apuestas.
+            </p>
+          </div>
+
+          <h2>Product-Market Fit: el concepto central</h2>
+          <div class="definition">
+            <div class="def-label">Concepto clave</div>
+            <p>
+              Product-Market Fit (PMF) es el estado en que un producto satisface
+              una demanda real de un segmento de mercado específico con
+              suficiente intensidad como para generar crecimiento orgánico
+              sostenible. Marc Andreessen lo definió como "estar en un buen
+              mercado con un producto capaz de satisfacerlo".
+            </p>
+          </div>
+          <p>
+            La señal más confiable de PMF no es la satisfacción en encuestas ni
+            las palabras de los usuarios, sino el comportamiento: los usuarios
+            vuelven sin que nadie los impulse, recomiendan el producto
+            espontáneamente y expresan pérdida ante la posibilidad de que
+            desaparezca.
+          </p>
+          <p>
+            Sean Ellis propone una métrica operativa: si más del 40% de tus
+            usuarios activos responden "muy decepcionado" ante la pregunta
+            "¿Cómo te sentirías si ya no pudieras usar este producto?", el PMF
+            ha sido alcanzado. Es una heurística, no una ley, pero captura la
+            intensidad de la necesidad con más precisión que las métricas de
+            satisfacción convencionales.
+          </p>
+
+          <h2>El modelo Jobs To Be Done</h2>
+          <div class="framework-box">
+            <div class="fw-label">Framework</div>
+            <h4>Jobs To Be Done (JTBD)</h4>
+            <p>
+              Clayton Christensen propuso que los usuarios no compran productos
+              sino que los "contratan" para hacer un trabajo específico en su
+              vida. El framework JTBD reencuadra la pregunta del PM: en lugar de
+              "¿qué característica quiere el usuario?", pregunta "¿qué trabajo
+              está tratando de hacer?".
+            </p>
+            <p>
+              Un trabajo tiene tres dimensiones: <strong>funcional</strong> (la
+              tarea objetiva), <strong>emocional</strong> (cómo quiere sentirse
+              el usuario al realizarla) y <strong>social</strong> (cómo quiere
+              ser percibido por otros). Un producto que atiende sólo la
+              dimensión funcional es vulnerable a la sustitución por cualquier
+              alternativa más barata; uno que atiende las tres crea lealtad
+              genuina.
+            </p>
+          </div>
+
+          <div class="case-box">
+            <div class="case-label">Caso práctico</div>
+            <h4>JTBD aplicado: Spotify vs. iTunes</h4>
+            <p>
+              El "trabajo" que los usuarios contratan a una aplicación de música
+              no es simplemente "escuchar canciones". Cuando se analiza con
+              JTBD, el trabajo es: "ayúdame a estar presente en conversaciones
+              culturales con mi entorno, descubrir quién soy a través de la
+              música, y llevar mi identidad sonora conmigo". Spotify entendió
+              este trabajo de forma más profunda que iTunes: el descubrimiento
+              algorítmico, las playlists colaborativas y el "Wrapped" anual
+              atienden la dimensión social y emocional que la biblioteca de
+              canciones de iTunes ignoraba.
+            </p>
+          </div>
+
+          <h3>Actividades de aprendizaje</h3>
+          <div class="exercise-box">
+            <div class="exercise-header" onclick="toggleExercise(this)">
+              <span class="exercise-tag tag-basic">Básico</span>
+              <span class="exercise-title">Clasificación de productos</span>
+              <span class="exercise-toggle">▾</span>
+            </div>
+            <div class="exercise-content">
+              <p>
+                Clasifica los siguientes productos en la taxonomía vista en el
+                módulo. Justifica tu clasificación y explica qué implicaciones
+                tiene para el PM:
+              </p>
+              <ul>
+                <li>Mercado Libre</li>
+                <li>Notion</li>
+                <li>WhatsApp Business API</li>
+                <li>
+                  la aplicación interna de pedidos de una cadena de restaurantes
+                </li>
+                <li>Duolingo</li>
+              </ul>
+            </div>
+          </div>
+          <div class="exercise-box">
+            <div class="exercise-header" onclick="toggleExercise(this)">
+              <span class="exercise-tag tag-intermediate">Intermedio</span>
+              <span class="exercise-title">Análisis de ciclo de vida</span>
+              <span class="exercise-toggle">▾</span>
+            </div>
+            <div class="exercise-content">
+              <p>
+                Selecciona un producto digital que conozcas bien. Determina en
+                qué fase del ciclo de vida se encuentra e identifica:
+              </p>
+              <ul>
+                <li>
+                  Las tres principales prioridades que debería tener el PM en
+                  este momento
+                </li>
+                <li>Las métricas más relevantes para esta fase</li>
+                <li>
+                  Los errores típicos que cometen los PMs en esta fase
+                  específica
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="exercise-box">
+            <div class="exercise-header" onclick="toggleExercise(this)">
+              <span class="exercise-tag tag-advanced">Avanzado</span>
+              <span class="exercise-title">Aplicación de JTBD</span>
+              <span class="exercise-toggle">▾</span>
+            </div>
+            <div class="exercise-content">
+              <p>
+                Elige un producto de tu uso cotidiano. Aplica el framework JTBD
+                completo:
+              </p>
+              <ul>
+                <li>
+                  Identifica el trabajo funcional, emocional y social que cumple
+                </li>
+                <li>
+                  ¿Qué alternativas (no necesariamente digitales) "compiten" por
+                  el mismo trabajo?
+                </li>
+                <li>
+                  ¿Qué funcionalidades actuales del producto atienden mal alguna
+                  dimensión del trabajo?
+                </li>
+                <li>
+                  Formula una hipótesis de producto que mejoraría el
+                  cumplimiento del trabajo
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="checklist">
+            <div class="checklist-title">Checklist de dominio — Módulo 02</div>
+            <label class="checklist-item"
+              ><input type="checkbox" /> Puedo distinguir producto de proyecto y
+              de servicio con ejemplos concretos.</label
+            >
+            <label class="checklist-item"
+              ><input type="checkbox" /> Conozco al menos 5 tipos de productos
+              digitales y sus diferencias.</label
+            >
+            <label class="checklist-item"
+              ><input type="checkbox" /> Puedo identificar en qué fase del ciclo
+              de vida se encuentra un producto dado.</label
+            >
+            <label class="checklist-item"
+              ><input type="checkbox" /> Entiendo y puedo explicar el concepto
+              de Product-Market Fit.</label
+            >
+            <label class="checklist-item"
+              ><input type="checkbox" /> Sé aplicar el framework JTBD a un
+              producto real.</label
+            >
+          </div>
+
+          <div class="summary-box">
+            <div class="sum-label">Resumen ejecutivo</div>
+            <p>
+              Un producto digital es un sistema de software diseñado para
+              entregar valor recurrente y escalable. Su ciclo de vida atraviesa
+              fases —exploración, MVP, crecimiento, madurez, declive— cada una
+              con prioridades distintas para el PM. El concepto de
+              Product-Market Fit sintetiza el objetivo central de las etapas
+              tempranas: encontrar el mercado y la propuesta de valor que
+              generan tracción orgánica.
+            </p>
+            <p>
+              El framework Jobs To Be Done ofrece una lente poderosa para
+              entender por qué los usuarios adoptan (o abandonan) un producto:
+              no por sus características sino por el trabajo que realizan en sus
+              vidas. Esta perspectiva reorienta radicalmente cómo el PM define
+              el problema y diseña la solución.
+            </p>
+          </div>
+
+          <div class="module-nav">
+            <button class="module-nav-btn" onclick="showSection('m01')">
+              <div class="nav-dir">← Anterior</div>
+              <div class="nav-title">El rol del PM</div>
+            </button>
+            <button class="module-nav-btn next" onclick="showSection('m03')">
+              <div class="nav-dir">Siguiente →</div>
+              <div class="nav-title">Estrategia de producto</div>
+            </button>
+          </div>
+        </section>
+
+        <!-- MÓDULO 03 -->
+        <section class="section" id="m03">
+          <h1 class="section-title">Estrategia de producto</h1>
+          <p class="section-sub">
+            Cómo se define, articula y ejecuta la estrategia de un producto
+            digital: visión, misión, positioning, y los frameworks que
+            transforman la ambición en decisiones concretas.
+          </p>
+
+          <h2>¿Qué es la estrategia de producto?</h2>
+          <div class="definition">
+            <div class="def-label">Definición</div>
+            <p>
+              La estrategia de producto es el conjunto de decisiones sobre dónde
+              competir, cómo crear valor diferencial y cómo asignar recursos
+              escasos para alcanzar una posición sostenible en el mercado. Es el
+              puente entre la visión de largo plazo y las decisiones tácticas
+              del día a día.
+            </p>
+          </div>
+          <p>
+            Una estrategia de producto no es una lista de funcionalidades ni un
+            roadmap detallado. Es un marco de razonamiento que permite al PM
+            decir "no" de forma coherente: cuando cada decisión de priorización
+            se puede conectar con la estrategia, el equipo opera con alineación
+            genuina en lugar de con acuerdo superficial.
+          </p>
+
+          <h2>La jerarquía estratégica</h2>
+          <div class="framework-box">
+            <div class="fw-label">Framework</div>
+            <h4>De la visión a la ejecución</h4>
+            <p>
+              <strong>Misión (por qué existimos):</strong> el propósito
+              fundamental de la empresa o del producto. No cambia con los
+              mercados. Ejemplo: "Conectar a las personas con las oportunidades
+              económicas" (LinkedIn).
+            </p>
+            <p>
+              <strong>Visión (adónde vamos):</strong> la descripción del estado
+              futuro que el producto busca crear, en un horizonte de 3 a 10
+              años. Debe ser inspiradora, específica y casi alcanzable.
+            </p>
+            <p>
+              <strong>Estrategia (cómo llegamos):</strong> las apuestas
+              prioritarias para los próximos 12-24 meses. Implica decir
+              explícitamente qué no se hará.
+            </p>
+            <p>
+              <strong>Objetivos (qué mediremos):</strong> los indicadores
+              concretos que confirmarían que la estrategia está funcionando.
+            </p>
+            <p>
+              <strong>Iniciativas (qué haremos):</strong> los proyectos y
+              funcionalidades que ejecutan la estrategia. Son la capa más
+              granular y la más cambiante.
+            </p>
+          </div>
+
+          <h2>Visión de producto</h2>
+          <p>
+            Una visión de producto efectiva cumple con tres condiciones: es lo
+            suficientemente específica para guiar decisiones, lo suficientemente
+            ambiciosa para inspirar al equipo y lo suficientemente flexible para
+            no quedar obsoleta ante cambios del mercado en el corto plazo.
+          </p>
+          <div class="case-box">
+            <div class="case-label">Ejemplo</div>
+            <h4>Visión de Amazon Prime Video</h4>
+            <p>
+              "Convertirnos en el servicio de entretenimiento preferido del
+              hogar, con contenido original que sea imposible de encontrar en
+              cualquier otro lugar." Esta visión guía decisiones sobre
+              producción de contenido, geografías de expansión, y qué tipo de
+              experiencias priorizar. Cuando el equipo debate si invertir en
+              documentales de nicho vs. series de acción masiva, la visión
+              ofrece un criterio.
+            </p>
+          </div>
+
+          <h2>Análisis estratégico: comprender el contexto</h2>
+          <h4>Las 5 Fuerzas de Porter aplicadas a productos digitales</h4>
+          <p>
+            Aunque el modelo de Porter fue diseñado para la estrategia
+            corporativa, su aplicación al contexto de producto digital revela
+            tensiones importantes:
+          </p>
+          <ul>
+            <li>
+              <strong>Rivalidad competitiva:</strong> ¿cuán intensa es la
+              competencia directa? En mercados con efectos de red fuertes (redes
+              sociales, marketplaces), el ganador suele llevarse todo.
+            </li>
+            <li>
+              <strong>Amenaza de nuevos entrantes:</strong> en digital, las
+              barreras de entrada son bajas para MVP pero altas para productos
+              con datos y efectos de red establecidos.
+            </li>
+            <li>
+              <strong>Poder de los compradores:</strong> los usuarios tienen muy
+              bajo costo de cambio en consumer apps; en enterprise, los
+              contratos multianuales crean lock-in.
+            </li>
+            <li>
+              <strong>Poder de los proveedores:</strong> Apple y Google son
+              proveedores de distribución con poder extraordinario sobre
+              cualquier app.
+            </li>
+            <li>
+              <strong>Amenaza de sustitutos:</strong> frecuentemente el
+              sustituto no es el competidor directo sino una solución analógica
+              o una categoría diferente.
+            </li>
+          </ul>
+
+          <h4>Análisis FODA orientado a producto</h4>
+          <div class="framework-box">
+            <div class="fw-label">Framework</div>
+            <h4>FODA estratégico de producto</h4>
+            <p>
+              El FODA aplicado a productos digitales requiere mayor
+              especificidad que el análisis corporativo genérico. Las
+              <strong>fortalezas</strong> deben expresarse en términos de
+              capacidades únicas (datos propietarios, tecnología exclusiva,
+              marca de confianza). Las <strong>debilidades</strong> deben ser
+              operacionalizables (deuda técnica específica, brechas en un
+              segmento de usuarios). Las <strong>oportunidades</strong> deben
+              conectarse con tendencias de comportamiento de usuario, no sólo de
+              mercado. Y las <strong>amenazas</strong> deben incluir la
+              disrupción por categorías adyacentes, no sólo la competencia
+              directa.
+            </p>
+          </div>
+
+          <h2>Positioning estratégico</h2>
+          <div class="definition">
+            <div class="def-label">Definición</div>
+            <p>
+              El positioning es la posición que un producto ocupa en la mente de
+              su usuario objetivo en relación con las alternativas disponibles.
+              Es el resultado de decisiones conscientes sobre a quién sirves,
+              qué problema específico resuelves y por qué de forma única.
+            </p>
+          </div>
+          <h4>El enunciado de positioning</h4>
+          <p>
+            April Dunford propone una estructura para articular el positioning
+            de forma operativa:
+          </p>
+          <ul>
+            <li><strong>Para</strong> [segmento de cliente específico]</li>
+            <li><strong>que tiene</strong> [problema o necesidad concreta]</li>
+            <li>
+              <strong>[nombre del producto]</strong>
+              <strong>es un</strong> [categoría]
+            </li>
+            <li><strong>que</strong> [beneficio principal]</li>
+            <li>
+              <strong>a diferencia de</strong> [alternativa competitiva
+              principal]
+            </li>
+            <li><strong>porque</strong> [razón diferencial creíble]</li>
+          </ul>
+
+          <h2>Moats: ventajas competitivas en productos digitales</h2>
+          <p>
+            Hamilton Helmer, en <em>7 Powers</em>, identifica las fuentes de
+            ventaja competitiva durable. En productos digitales las más
+            relevantes son:
+          </p>
+          <div class="key-concepts-grid">
+            <div class="concept-card">
+              <div class="concept-name">Efectos de red</div>
+              <p>
+                El valor del producto aumenta con cada usuario adicional. El
+                moat más poderoso en plataformas (LinkedIn, WhatsApp).
+              </p>
+            </div>
+            <div class="concept-card">
+              <div class="concept-name">Costos de cambio</div>
+              <p>
+                El usuario pierde datos, flujos de trabajo o integraciones al
+                abandonar el producto. Fuerte en SaaS de gestión (Salesforce,
+                SAP).
+              </p>
+            </div>
+            <div class="concept-card">
+              <div class="concept-name">Economías de escala</div>
+              <p>
+                A mayor volumen, menor costo unitario. Relevante en
+                infraestructura (AWS, Google Cloud).
+              </p>
+            </div>
+            <div class="concept-card">
+              <div class="concept-name">Datos propietarios</div>
+              <p>
+                Datos únicos que permiten un modelo de ML o personalización que
+                los competidores no pueden replicar.
+              </p>
+            </div>
+            <div class="concept-card">
+              <div class="concept-name">Marca</div>
+              <p>
+                La confianza depositada en una marca reduce la fricción de
+                adquisición y el churn. Crítica en categorías con alta
+                sensibilidad a la privacidad o la seguridad.
+              </p>
+            </div>
+          </div>
+
+          <div class="exercise-box">
+            <div class="exercise-header" onclick="toggleExercise(this)">
+              <span class="exercise-tag tag-advanced">Avanzado</span>
+              <span class="exercise-title"
+                >Definición estratégica de producto</span
+              >
+              <span class="exercise-toggle">▾</span>
+            </div>
+            <div class="exercise-content">
+              <p>
+                Eres PM de un nuevo producto de fintech para pagos digitales en
+                Latinoamérica. Define:
+              </p>
+              <ul>
+                <li>Una visión de producto para 5 años</li>
+                <li>El positioning usando la estructura de April Dunford</li>
+                <li>
+                  Las dos o tres apuestas estratégicas más importantes para los
+                  próximos 18 meses
+                </li>
+                <li>¿Qué "moat" buscarás construir y por qué?</li>
+                <li>¿Qué cosas explícitamente no harás en este período?</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="checklist">
+            <div class="checklist-title">Checklist de dominio — Módulo 03</div>
+            <label class="checklist-item"
+              ><input type="checkbox" /> Puedo articular la diferencia entre
+              visión, estrategia, objetivo e iniciativa.</label
+            >
+            <label class="checklist-item"
+              ><input type="checkbox" /> Puedo escribir un enunciado de
+              positioning completo para un producto.</label
+            >
+            <label class="checklist-item"
+              ><input type="checkbox" /> Conozco y puedo explicar al menos 4
+              tipos de moat en productos digitales.</label
+            >
+            <label class="checklist-item"
+              ><input type="checkbox" /> Sé aplicar el análisis FODA con
+              especificidad de producto.</label
+            >
+            <label class="checklist-item"
+              ><input type="checkbox" /> Entiendo que la estrategia implica
+              explicitar qué no se hará.</label
+            >
+          </div>
+
+          <div class="summary-box">
+            <div class="sum-label">Resumen ejecutivo</div>
+            <p>
+              La estrategia de producto es el marco de razonamiento que conecta
+              la ambición de largo plazo con las decisiones cotidianas de
+              priorización. Parte de una visión inspiradora, pasa por un
+              positioning explícito y se concreta en apuestas estratégicas
+              medibles. Construir moats —efectos de red, costos de cambio, datos
+              propietarios— es el objetivo estratégico de largo plazo de
+              cualquier producto con aspiraciones de durabilidad competitiva.
+            </p>
+          </div>
+
+          <div class="module-nav">
+            <button class="module-nav-btn" onclick="showSection('m02')">
+              <div class="nav-dir">← Anterior</div>
+              <div class="nav-title">El producto digital</div>
+            </button>
+            <button class="module-nav-btn next" onclick="showSection('m04')">
+              <div class="nav-dir">Siguiente →</div>
+              <div class="nav-title">Research y usuarios</div>
+            </button>
+          </div>
+        </section>
+
+        <!-- MÓDULO 04 -->
+        <section class="section" id="m04">
+          <h1 class="section-title">Research y comprensión del usuario</h1>
+          <p class="section-sub">
+            Métodos, herramientas y mentalidad para comprender profundamente a
+            los usuarios: sus necesidades, comportamientos, contextos y
+            motivaciones.
+          </p>
+
+          <h2>Por qué el research es el trabajo central del PM</h2>
+          <p>
+            La suposición más peligrosa en product management es suponer que se
+            sabe lo que el usuario necesita sin haberlo investigado. La mayoría
+            de los fracasos de producto no se deben a una ejecución técnica
+            deficiente sino a haber construido algo que nadie necesitaba con
+            suficiente intensidad. El research es el mecanismo que permite
+            reemplazar suposiciones con evidencia antes de comprometer recursos
+            de desarrollo.
+          </p>
+
+          <h2>El espectro del research</h2>
+          <div class="framework-box">
+            <div class="fw-label">Framework</div>
+            <h4>Investigación cualitativa vs. cuantitativa</h4>
+            <p>
+              <strong>Cualitativa:</strong> comprende el "por qué". Genera
+              hipótesis, revela motivaciones ocultas, descubre problemas no
+              articulados. Métodos: entrevistas en profundidad, observación
+              contextual, diarios de usuario, grupos focales.
+            </p>
+            <p>
+              <strong>Cuantitativa:</strong> mide el "cuánto". Valida hipótesis
+              a escala, identifica patrones estadísticos, dimensiona el
+              problema. Métodos: encuestas, analytics de comportamiento, A/B
+              tests, análisis de cohortes.
+            </p>
+            <p>
+              El error frecuente es elegir entre los dos cuando la respuesta
+              correcta es usarlos en secuencia: la investigación cualitativa
+              genera las hipótesis que la investigación cuantitativa valida a
+              escala.
+            </p>
+          </div>
+
+          <h2>Entrevistas de usuario: el método más valioso</h2>
+          <p>
+            Las entrevistas en profundidad son la herramienta de mayor retorno
+            para el PM. No porque reemplacen a los datos, sino porque revelan el
+            contexto, las motivaciones y las narrativas que los datos nunca
+            podrán capturar.
+          </p>
+
+          <h4>Principios de una buena entrevista</h4>
+          <ul>
+            <li>
+              <strong>Preguntas abiertas:</strong> "Cuéntame cómo haces X"
+              produce diez veces más información que "¿Usas X para hacer Y?"
+            </li>
+            <li>
+              <strong>Explorar el pasado, no el futuro:</strong> "¿Cuándo fue la
+              última vez que...?" es más confiable que "¿Cuánto pagarías
+              por...?"
+            </li>
+            <li>
+              <strong>Silencio productivo:</strong> esperar después de una
+              respuesta genera continuación valiosa que la siguiente pregunta
+              habría interrumpido
+            </li>
+            <li>
+              <strong>Explorar la emoción:</strong> "¿Cómo te hizo sentir eso?"
+              accede a la dimensión emocional que guía los comportamientos
+              reales
+            </li>
+            <li>
+              <strong>No ofrecer soluciones:</strong> el entrevistador no vende,
+              escucha
+            </li>
+          </ul>
+
+          <h4>El framework de Teresa Torres: Opportunity Solution Trees</h4>
+          <p>
+            Teresa Torres propone organizar el output de las entrevistas en un
+            árbol de oportunidades: cada problema identificado por el usuario es
+            una "oportunidad" que puede conectarse con posibles soluciones y con
+            los resultados de negocio que busca el PM. Este árbol visual permite
+            al equipo ver el espacio de posibilidades sin quedarse atrapado en
+            la primera solución obvia.
+          </p>
+
+          <h2>Segmentación y personas</h2>
+          <div class="definition">
+            <div class="def-label">Definición</div>
+            <p>
+              Una persona de usuario (user persona) es una representación
+              arquetípica de un segmento de usuarios, construida a partir de
+              datos reales de investigación. No es una persona inventada ni un
+              perfil demográfico genérico; es una síntesis de patrones de
+              comportamiento, motivaciones, frustraciones y contexto observados
+              en usuarios reales.
+            </p>
+          </div>
+          <div class="warning-box">
+            <div class="warn-label">Trampa común</div>
+            <p>
+              Las personas demográficas ("María, 35 años, profesional, vive en
+              Buenos Aires") son casi inútiles para decisiones de producto. Las
+              personas efectivas están definidas por comportamientos y
+              motivaciones: "el usuario que pospone decisiones porque le da
+              miedo equivocarse" o "el usuario que delega toda la gestión a
+              terceros por falta de tiempo". Estos patrones trascienden la
+              demografía y guían decisiones de diseño reales.
+            </p>
+          </div>
+
+          <h2>Mapa de empatía y Customer Journey</h2>
+          <div class="framework-box">
+            <div class="fw-label">Framework</div>
+            <h4>Mapa de empatía</h4>
+            <p>
+              El mapa de empatía organiza los hallazgos del research en cuatro
+              cuadrantes: qué <strong>piensa y siente</strong> el usuario
+              (miedos, aspiraciones, preocupaciones profundas); qué
+              <strong>ve</strong> en su entorno (mercado, influencias,
+              propuestas disponibles); qué <strong>dice y hace</strong> en
+              público; y qué <strong>escucha</strong> de su entorno. La tensión
+              entre lo que piensa/siente y lo que dice/hace es frecuentemente la
+              zona más reveladora.
+            </p>
+          </div>
+          <div class="framework-box">
+            <div class="fw-label">Framework</div>
+            <h4>Customer Journey Map</h4>
+            <p>
+              El mapa de viaje del cliente visualiza la experiencia completa del
+              usuario a lo largo del tiempo, desde el primer contacto con el
+              problema hasta el uso avanzado del producto. Identifica las
+              etapas, los touchpoints, las emociones en cada punto, los dolores
+              específicos y las oportunidades de mejora. Es especialmente útil
+              para descubrir problemas de onboarding, retención y expansión que
+              los datos cuantitativos señalan pero no explican.
+            </p>
+          </div>
+
+          <div class="case-box">
+            <div class="case-label">Caso práctico</div>
+            <h4>Research en Airbnb: redescubriendo el problema</h4>
+            <p>
+              En sus primeros años, Airbnb tenía baja conversión en Nueva York.
+              El análisis de datos mostraba que los usuarios llegaban a los
+              listados pero no reservaban. La hipótesis del equipo era un
+              problema de precio. Sin embargo, cuando el PM fue a New York y
+              entrevistó a hosts y visitó los espacios, descubrió el problema
+              real: las fotos eran de pésima calidad y no comunicaban confianza.
+              La solución no fue un cambio de algoritmo de precios sino
+              contratar fotógrafos profesionales. La conversión mejoró de forma
+              inmediata. Este es el arquetipo de por qué el research cualitativo
+              precede al cuantitativo.
+            </p>
+          </div>
+
+          <h3>Actividades de aprendizaje</h3>
+          <div class="exercise-box">
+            <div class="exercise-header" onclick="toggleExercise(this)">
+              <span class="exercise-tag tag-basic">Básico</span>
+              <span class="exercise-title">Diseño de guía de entrevista</span>
+              <span class="exercise-toggle">▾</span>
+            </div>
+            <div class="exercise-content">
+              <p>
+                Estás investigando los hábitos de gestión del dinero personal en
+                jóvenes de 22-35 años. Diseña una guía de entrevista de 45
+                minutos con:
+              </p>
+              <ul>
+                <li>
+                  5 preguntas de calentamiento sobre el contexto financiero
+                  general
+                </li>
+                <li>
+                  10 preguntas de exploración profunda sobre comportamientos
+                  específicos
+                </li>
+                <li>
+                  5 preguntas de cierre sobre aspiraciones y frustraciones
+                </li>
+              </ul>
+              <p>
+                Identifica qué preguntas podrían generar sesgo y cómo las
+                reformularías.
+              </p>
+            </div>
+          </div>
+          <div class="exercise-box">
+            <div class="exercise-header" onclick="toggleExercise(this)">
+              <span class="exercise-tag tag-intermediate">Intermedio</span>
+              <span class="exercise-title">Construcción de persona</span>
+              <span class="exercise-toggle">▾</span>
+            </div>
+            <div class="exercise-content">
+              <p>
+                A partir de los siguientes quotes de entrevistas simuladas,
+                construye una persona de usuario completa:
+              </p>
+              <ul>
+                <li>
+                  "Siempre dejo todo para último momento con el tema del dinero,
+                  me genera ansiedad"
+                </li>
+                <li>
+                  "Uso la aplicación del banco pero nunca sé qué significan los
+                  números realmente"
+                </li>
+                <li>
+                  "Me gustaría poder ahorrar más pero no sé por dónde empezar"
+                </li>
+                <li>
+                  "Confío más en el consejo de un amigo que en cualquier
+                  artículo financiero"
+                </li>
+              </ul>
+              <p>
+                Tu persona debe incluir: nombre, motivaciones profundas,
+                frustraciones, comportamientos clave, y el trabajo (JTBD) que
+                contrataría a un producto financiero.
+              </p>
+            </div>
+          </div>
+
+          <div class="checklist">
+            <div class="checklist-title">Checklist de dominio — Módulo 04</div>
+            <label class="checklist-item"
+              ><input type="checkbox" /> Puedo diseñar una guía de entrevista de
+              usuario efectiva.</label
+            >
+            <label class="checklist-item"
+              ><input type="checkbox" /> Conozco la diferencia entre research
+              cualitativo y cuantitativo y cuándo usar cada uno.</label
+            >
+            <label class="checklist-item"
+              ><input type="checkbox" /> Puedo construir una persona basada en
+              investigación real (no supuestos).</label
+            >
+            <label class="checklist-item"
+              ><input type="checkbox" /> Sé construir un mapa de empatía y un
+              customer journey map.</label
+            >
+            <label class="checklist-item"
+              ><input type="checkbox" /> Entiendo por qué el research precede a
+              la solución.</label
+            >
+          </div>
+
+          <div class="summary-box">
+            <div class="sum-label">Resumen ejecutivo</div>
+            <p>
+              La comprensión profunda del usuario es el fundamento de todo el
+              trabajo de producto. Sin evidencia de research, las decisiones son
+              suposiciones disfrazadas. El PM efectivo combina métodos
+              cualitativos (entrevistas, observación) para generar hipótesis con
+              métodos cuantitativos (analytics, encuestas) para validarlas a
+              escala. Las personas de usuario, los mapas de empatía y los
+              customer journeys son herramientas de síntesis que traducen el
+              research en comprensión compartida y accionable para todo el
+              equipo.
+            </p>
+          </div>
+
+          <div class="module-nav">
+            <button class="module-nav-btn" onclick="showSection('m03')">
+              <div class="nav-dir">← Anterior</div>
+              <div class="nav-title">Estrategia de producto</div>
+            </button>
+            <button class="module-nav-btn next" onclick="showSection('m05')">
+              <div class="nav-dir">Siguiente →</div>
+              <div class="nav-title">Definición del problema</div>
+            </button>
+          </div>
+        </section>
+
+        <!-- MÓDULO 05 -->
+        <section class="section" id="m05">
+          <h1 class="section-title">Definición del problema</h1>
+          <p class="section-sub">
+            El arte y la técnica de formular problemas con precisión: problem
+            statements, árboles de problemas, hipótesis y la lógica del espacio
+            del problema vs. espacio de la solución.
+          </p>
+
+          <h2>Por qué la definición del problema es el trabajo más difícil</h2>
+          <p>
+            La tendencia humana es saltar a soluciones. Es más cómodo debatir
+            qué funcionalidad agregar que profundizar en qué problema estamos
+            realmente tratando de resolver. Este salto prematuro al espacio de
+            la solución es la causa más frecuente de productos que funcionan
+            correctamente pero no generan valor: están resolviendo el problema
+            equivocado con perfección técnica.
+          </p>
+          <div class="definition">
+            <div class="def-label">Principio</div>
+            <p>
+              Un problema bien definido contiene la mitad de su solución. Cuando
+              el PM puede articular con precisión cuál es el problema, para
+              quién existe, en qué contexto ocurre y cuál es su magnitud, el
+              espacio de posibles soluciones se reduce dramáticamente y la
+              probabilidad de éxito aumenta de forma proporcional.
+            </p>
+          </div>
+
+          <h2>Espacio del problema vs. espacio de la solución</h2>
+          <p>
+            Alberto Savoia y otros pensadores de producto han formalizado esta
+            distinción fundamental:
+          </p>
+          <ul>
+            <li>
+              <strong>Espacio del problema:</strong> el mundo tal como es, con
+              sus fricciones, ineficiencias y necesidades insatisfechas. No hay
+              productos aquí, sólo realidad del usuario.
+            </li>
+            <li>
+              <strong>Espacio de la solución:</strong> el mundo tal como podría
+              ser, con artefactos, funcionalidades y sistemas diseñados para
+              resolver los problemas identificados.
+            </li>
+          </ul>
+          <p>
+            El PM debe resistir la presión de stakeholders, ingenieros y
+            usuarios de operar exclusivamente en el espacio de la solución. Los
+            usuarios rara vez articulan problemas; articulan soluciones ("quiero
+            un botón para hacer X"). El trabajo del PM es traducir esas
+            solicitudes de regreso al problema subyacente antes de evaluar si la
+            solución propuesta es la mejor posible.
+          </p>
+
+          <h2>Frameworks para definir problemas</h2>
+          <h4>El Problem Statement</h4>
+          <p>Un problem statement efectivo sigue esta estructura:</p>
+          <div class="framework-box">
+            <div class="fw-label">Framework</div>
+            <h4>Estructura del Problem Statement</h4>
+            <p>
+              <strong>[Persona]</strong> necesita una manera de
+              <strong>[necesidad o deseo]</strong> porque
+              <strong>[insight o razón subyacente]</strong>.
+            </p>
+            <p>
+              Ejemplo débil: "Los usuarios quieren poder exportar sus datos".
+              Ejemplo fuerte: "Los administradores de cuentas enterprise
+              necesitan una manera de extraer datos de uso hacia sus
+              herramientas de reporting internas, porque su organización mide el
+              ROI de todas las herramientas en una plataforma centralizada y sin
+              esta capacidad no pueden justificar la renovación del contrato".
+            </p>
+            <p>
+              La diferencia entre ambos no es sólo semántica: el segundo guía
+              hacia una solución muy específica (integración con herramientas de
+              reporting, no sólo un CSV), hacia un segmento prioritario
+              (enterprise, no todos los usuarios) y hacia una métrica de éxito
+              (reducción del churn en cuentas enterprise).
+            </p>
+          </div>
+
+          <h4>Los 5 Porqués</h4>
+          <p>
+            Desarrollado en el sistema de producción de Toyota, los 5 Porqués es
+            una técnica de iteración causal que busca la causa raíz de un
+            problema mediante cinco niveles sucesivos de interrogación.
+          </p>
+          <div class="case-box">
+            <div class="case-label">Ejemplo aplicado</div>
+            <h4>5 Porqués en un producto de e-commerce</h4>
+            <p>
+              <strong>Problema inicial:</strong> "Los usuarios abandonan el
+              carrito". ¿Por qué? "Porque el proceso de pago tiene fricción".
+              ¿Por qué? "Porque solicita datos que ya tenemos en su perfil".
+              ¿Por qué? "Porque el módulo de pago no está integrado con el
+              módulo de perfil". ¿Por qué? "Porque fueron construidos por
+              equipos distintos sin API compartida". ¿Por qué? "Porque la
+              arquitectura técnica no fue diseñada para compartir datos entre
+              módulos".
+            </p>
+            <p>
+              La solución real no es "simplificar el formulario" sino rediseñar
+              la arquitectura de datos o, más tácticamente, construir la
+              integración entre módulos. Sin los 5 Porqués, el PM habría
+              implementado una mejora de UX que no resolvía el problema real.
+            </p>
+          </div>
+
+          <h4>How Might We (HMW)</h4>
+          <p>
+            La formulación "¿Cómo podríamos...?" convierte un problema en una
+            invitación abierta a la solución. Es un puente elegante entre el
+            espacio del problema y el espacio de la solución: lo suficientemente
+            específico para dar dirección, lo suficientemente abierto para no
+            prescribir la respuesta.
+          </p>
+          <p>
+            Un HMW efectivo tiene el nivel de especificidad correcto: "¿Cómo
+            podríamos mejorar el producto?" es demasiado amplio; "¿Cómo
+            podríamos rellenar automáticamente el formulario de pago con los
+            datos del perfil?" es demasiado restrictivo (ya está prescribiendo
+            la solución). El punto justo es: "¿Cómo podríamos hacer que el
+            proceso de pago sea transparente para usuarios existentes?"
+          </p>
+
+          <h2>Dimensionamiento del problema</h2>
+          <p>
+            Un problema bien definido también incluye su dimensión. El PM debe
+            poder responder: ¿cuántos usuarios experimentan este problema? ¿Con
+            qué frecuencia? ¿Cuál es el costo para el usuario y para el negocio?
+            Este dimensionamiento permite priorizar problemas entre sí y
+            construir el caso de negocio para resolverlos.
+          </p>
+
+          <h3>Actividades de aprendizaje</h3>
+          <div class="exercise-box">
+            <div class="exercise-header" onclick="toggleExercise(this)">
+              <span class="exercise-tag tag-intermediate">Intermedio</span>
+              <span class="exercise-title"
+                >De la solicitud al problema real</span
+              >
+              <span class="exercise-toggle">▾</span>
+            </div>
+            <div class="exercise-content">
+              <p>
+                Transforma las siguientes solicitudes de usuarios en problem
+                statements bien formulados usando la técnica de los 5 Porqués:
+              </p>
+              <ul>
+                <li>"Quiero poder ordenar la lista alfabéticamente"</li>
+                <li>"Necesito que la app envíe notificaciones"</li>
+                <li>"¿Por qué no puedo exportar en PDF?"</li>
+                <li>"La app es muy lenta"</li>
+              </ul>
+            </div>
+          </div>
+          <div class="exercise-box">
+            <div class="exercise-header" onclick="toggleExercise(this)">
+              <span class="exercise-tag tag-advanced">Avanzado</span>
+              <span class="exercise-title"
+                >Pensamiento de producto: definir antes de resolver</span
+              >
+              <span class="exercise-toggle">▾</span>
+            </div>
+            <div class="exercise-content">
+              <p>
+                El CEO de una app de delivery te dice: "Nuestro Net Promoter
+                Score bajó 15 puntos este trimestre. Tenemos que hacer algo
+                urgente". Antes de proponer cualquier solución:
+              </p>
+              <ul>
+                <li>¿Qué preguntas harías para diagnosticar el problema?</li>
+                <li>¿Qué datos cualitativos y cuantitativos necesitarías?</li>
+                <li>Formula al menos 3 hipótesis de causas raíz distintas</li>
+                <li>¿Cómo priorizarías cuál hipótesis investigar primero?</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="checklist">
+            <div class="checklist-title">Checklist de dominio — Módulo 05</div>
+            <label class="checklist-item"
+              ><input type="checkbox" /> Puedo distinguir el espacio del
+              problema del espacio de la solución.</label
+            >
+            <label class="checklist-item"
+              ><input type="checkbox" /> Sé escribir un problem statement
+              completo y accionable.</label
+            >
+            <label class="checklist-item"
+              ><input type="checkbox" /> Puedo aplicar los 5 Porqués para llegar
+              a la causa raíz de un problema.</label
+            >
+            <label class="checklist-item"
+              ><input type="checkbox" /> Sé formular preguntas HMW del nivel de
+              especificidad correcto.</label
+            >
+            <label class="checklist-item"
+              ><input type="checkbox" /> Entiendo por qué dimensionar el
+              problema es parte de definirlo.</label
+            >
+          </div>
+
+          <div class="module-nav">
+            <button class="module-nav-btn" onclick="showSection('m04')">
+              <div class="nav-dir">← Anterior</div>
+              <div class="nav-title">Research y usuarios</div>
+            </button>
+            <button class="module-nav-btn next" onclick="showSection('m06')">
+              <div class="nav-dir">Siguiente →</div>
+              <div class="nav-title">Ideación y solución</div>
+            </button>
+          </div>
+        </section>
+
+        <!-- MÓDULO 06 -->
+        <section class="section" id="m06">
+          <h1 class="section-title">Ideación y solución</h1>
+          <p class="section-sub">
+            Técnicas para generar, evaluar y validar soluciones: desde la
+            ideación divergente hasta el prototipado y la experimentación.
+          </p>
+
+          <h2>El proceso de ideación</h2>
+          <p>
+            Una vez definido el problema con precisión, el PM abre el espacio de
+            soluciones posibles. La ideación efectiva requiere dos fases
+            distintas: una fase <em>divergente</em> donde se generan tantas
+            ideas como sea posible sin juzgar, y una fase
+            <em>convergente</em> donde se evalúan, filtran y priorizan las
+            mejores opciones. Mezclar ambas fases —juzgar mientras se genera— es
+            el error más frecuente y el que produce resultados más mediocres.
+          </p>
+
+          <h2>Técnicas de ideación</h2>
+          <div class="key-concepts-grid">
+            <div class="concept-card">
+              <div class="concept-name">Brainstorming estructurado</div>
+              <p>
+                Sesión facilitada con reglas explícitas: ninguna idea es mala en
+                la primera ronda, se construye sobre las ideas de otros, se
+                fomenta la cantidad sobre la calidad inicial.
+              </p>
+            </div>
+            <div class="concept-card">
+              <div class="concept-name">Crazy 8s</div>
+              <p>
+                Técnica de Google Ventures: 8 bocetos de soluciones distintas en
+                8 minutos. Fuerza rapidez y volumen, previniendo la fijación en
+                la primera idea.
+              </p>
+            </div>
+            <div class="concept-card">
+              <div class="concept-name">Analogías de otras industrias</div>
+              <p>
+                ¿Cómo resuelve este problema un hospital, un hotel, una
+                aerolínea? Importar soluciones de otros contextos genera
+                innovación lateral.
+              </p>
+            </div>
+            <div class="concept-card">
+              <div class="concept-name">¿Y si...?</div>
+              <p>
+                Preguntas provocadoras que rompen supuestos: "¿Y si eliminamos
+                el onboarding?", "¿Y si el usuario no pudiera equivocarse?", "¿Y
+                si el producto fuera totalmente gratis?"
+              </p>
+            </div>
+          </div>
+
+          <h2>Validación de hipótesis</h2>
+          <div class="framework-box">
+            <div class="fw-label">Framework</div>
+            <h4>El ciclo Build-Measure-Learn</h4>
+            <p>
+              Eric Ries, en <em>The Lean Startup</em>, propone que las startups
+              —y los equipos de producto— deben operar como máquinas de
+              aprendizaje validado. El ciclo BML tiene tres fases:
+            </p>
+            <p>
+              <strong>Build (construir):</strong> crear el artefacto más pequeño
+              posible que permita probar la hipótesis. No el producto ideal,
+              sino el mínimo necesario para aprender.
+            </p>
+            <p>
+              <strong>Measure (medir):</strong> recolectar datos reales de
+              comportamiento de usuarios en contacto con el artefacto. No
+              opiniones, sino comportamiento observable.
+            </p>
+            <p>
+              <strong>Learn (aprender):</strong> analizar si la hipótesis fue
+              validada o refutada. Decidir si se persevera (continúa en la misma
+              dirección), se pivota (cambia de dirección) o se abandona (el
+              problema no era tan urgente como se pensaba).
+            </p>
+          </div>
+
+          <h2>El MVP: Minimum Viable Product</h2>
+          <div class="definition">
+            <div class="def-label">Definición</div>
+            <p>
+              Un MVP es la versión de un producto con la cantidad mínima de
+              funcionalidades que permite aprender lo máximo posible sobre los
+              usuarios con la mínima inversión de recursos. No es el producto
+              más simple posible, sino el producto más simple que puede
+              responder las preguntas más críticas.
+            </p>
+          </div>
+          <div class="warning-box">
+            <div class="warn-label">Malentendido frecuente</div>
+            <p>
+              El MVP no es un producto inacabado ni de baja calidad. Es un
+              producto deliberadamente reducido en alcance pero con una calidad
+              de experiencia adecuada para la hipótesis que prueba. Entregar
+              algo roto o frustrante no valida nada: sólo mide la tolerancia de
+              los usuarios a la frustración.
+            </p>
+          </div>
+
+          <h4>Tipos de MVP</h4>
+          <ul>
+            <li>
+              <strong>Concierge MVP:</strong> el "producto" es ejecutado
+              manualmente por personas. Valida la demanda antes de automatizar.
+              Zappos comenzó comprando zapatos en tiendas físicas para probar
+              que la gente compraría calzado online.
+            </li>
+            <li>
+              <strong>Wizard of Oz MVP:</strong> el usuario cree que interactúa
+              con un sistema automatizado, pero en realidad es un proceso manual
+              detrás. Ideal para probar flujos de IA o automatización antes de
+              construirlos.
+            </li>
+            <li>
+              <strong>Landing page MVP:</strong> prueba de demanda antes de
+              construir el producto. Se mide la tasa de conversión en la
+              intención de compra o registro.
+            </li>
+            <li>
+              <strong>Prototipo funcional:</strong> versión navegable del
+              producto con funcionalidades reales pero limitadas.
+            </li>
+          </ul>
+
+          <h2>Prototipado</h2>
+          <p>
+            El prototipo es la herramienta de comunicación más efectiva del PM
+            con diseño, ingeniería y usuarios. Externaliza ideas abstractas en
+            artefactos concretos que pueden ser discutidos, criticados y
+            mejorados. Hay una jerarquía de fidelidad:
+          </p>
+          <ul>
+            <li>
+              <strong>Bocetos (sketches):</strong> papel y lápiz. Rápidos,
+              desechables, perfectos para exploración inicial
+            </li>
+            <li>
+              <strong>Wireframes:</strong> estructura de pantallas sin visual.
+              Permiten validar flujos y arquitectura de información
+            </li>
+            <li>
+              <strong>Mockups:</strong> representación visual fiel pero
+              estática. Comunican el diseño final sin interactividad
+            </li>
+            <li>
+              <strong>Prototipos interactivos:</strong> simulación navegable.
+              Permiten tests de usabilidad realistas
+            </li>
+            <li>
+              <strong>Spike técnico:</strong> código de prueba para validar una
+              solución técnica específica
+            </li>
+          </ul>
+
+          <div class="exercise-box">
+            <div class="exercise-header" onclick="toggleExercise(this)">
+              <span class="exercise-tag tag-advanced">Avanzado</span>
+              <span class="exercise-title"
+                >Diseño de experimento de validación</span
+              >
+              <span class="exercise-toggle">▾</span>
+            </div>
+            <div class="exercise-content">
+              <p>
+                Tienes la hipótesis de que los usuarios de tu app de finanzas
+                personales pagarían $5/mes por una función de proyección
+                automática de gastos futuros basada en su historial. Diseña un
+                experimento de validación que:
+              </p>
+              <ul>
+                <li>
+                  Defina la hipótesis con precisión (¿qué mides, cuánto es el
+                  éxito?)
+                </li>
+                <li>Elija el tipo de MVP más apropiado</li>
+                <li>Determine el tamaño de muestra mínimo necesario</li>
+                <li>
+                  Anticipe los resultados posibles y qué harías en cada caso
+                  (perseverar, pivotar, abandonar)
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="checklist">
+            <div class="checklist-title">Checklist de dominio — Módulo 06</div>
+            <label class="checklist-item"
+              ><input type="checkbox" /> Puedo facilitar una sesión de ideación
+              efectiva distinguiendo las fases divergente y convergente.</label
+            >
+            <label class="checklist-item"
+              ><input type="checkbox" /> Entiendo y puedo aplicar el ciclo
+              Build-Measure-Learn.</label
+            >
+            <label class="checklist-item"
+              ><input type="checkbox" /> Conozco la definición correcta de MVP y
+              sus diferentes tipos.</label
+            >
+            <label class="checklist-item"
+              ><input type="checkbox" /> Puedo diseñar un experimento de
+              validación con hipótesis clara y criterio de éxito
+              definido.</label
+            >
+            <label class="checklist-item"
+              ><input type="checkbox" /> Sé elegir el nivel de fidelidad de
+              prototipo apropiado para cada situación.</label
+            >
+          </div>
+
+          <div class="module-nav">
+            <button class="module-nav-btn" onclick="showSection('m05')">
+              <div class="nav-dir">← Anterior</div>
+              <div class="nav-title">Definición del problema</div>
+            </button>
+            <button class="module-nav-btn next" onclick="showSection('m07')">
+              <div class="nav-dir">Siguiente →</div>
+              <div class="nav-title">Frameworks de priorización</div>
+            </button>
+          </div>
+        </section>
+
+        <!-- MÓDULO 07 -->
+        <section class="section" id="m07">
+          <h1 class="section-title">Frameworks de priorización</h1>
+          <p class="section-sub">
+            Métodos sistemáticos para decidir qué construir primero: RICE, ICE,
+            MoSCoW, Kano, Cost of Delay y la lógica de la priorización
+            estratégica.
+          </p>
+
+          <h2>El problema central de la priorización</h2>
+          <p>
+            Todo equipo de producto tiene más ideas buenas que tiempo para
+            construirlas. La priorización no es elegir entre lo bueno y lo malo,
+            sino entre lo bueno y lo bueno con recursos finitos. Esta es la
+            responsabilidad más difícil —y más importante— del PM: cada vez que
+            dice "sí" a algo implícitamente está diciendo "no" a todo lo demás.
+          </p>
+          <p>
+            La priorización sin framework es en realidad gestión por urgencia:
+            quien grita más fuerte o tiene más jerarquía determina qué se
+            construye. Los frameworks de priorización no son perfectos, pero son
+            transparentes, defensibles y reducen el sesgo político en las
+            decisiones de backlog.
+          </p>
+
+          <h2>RICE: el framework más usado</h2>
+          <div class="framework-box">
+            <div class="fw-label">Framework</div>
+            <h4>RICE Scoring</h4>
+            <p>
+              <strong>Reach (Alcance):</strong> ¿cuántos usuarios se verán
+              afectados por esta iniciativa en un período determinado? Se
+              expresa en número de usuarios/mes.
+            </p>
+            <p>
+              <strong>Impact (Impacto):</strong> ¿cuánto contribuye esta
+              iniciativa al objetivo principal? Se estima en una escala (0.25,
+              0.5, 1, 2, 3), donde 3 es impacto masivo y 0.25 es mínimo.
+            </p>
+            <p>
+              <strong>Confidence (Confianza):</strong> ¿qué tan seguros estamos
+              de nuestras estimaciones de Reach e Impact? Se expresa en
+              porcentaje (100% = evidencia sólida, 50% = intuición, 20% =
+              especulación pura).
+            </p>
+            <p>
+              <strong>Effort (Esfuerzo):</strong> ¿cuánto tiempo de equipo
+              requiere esta iniciativa? Se expresa en personas-mes.
+            </p>
+            <p>
+              La fórmula: <code>(Reach × Impact × Confidence) / Effort</code>.
+              Las iniciativas con mayor score RICE se priorizan sobre las de
+              menor score.
+            </p>
+          </div>
+
+          <h2>ICE: simplicidad y velocidad</h2>
+          <div class="framework-box">
+            <div class="fw-label">Framework</div>
+            <h4>ICE Scoring</h4>
+            <p>
+              Versión simplificada de RICE, útil para priorización rápida o en
+              equipos pequeños. Evalúa tres dimensiones en escala 1-10:
+            </p>
+            <p>
+              <strong>Impact:</strong> impacto esperado si la iniciativa tiene
+              éxito.
+            </p>
+            <p>
+              <strong>Confidence:</strong> nivel de certeza sobre el impacto
+              estimado.
+            </p>
+            <p>
+              <strong>Ease:</strong> facilidad de implementación (inverso del
+              esfuerzo).
+            </p>
+            <p>
+              Fórmula: <code>Impact × Confidence × Ease</code>. ICE es menos
+              preciso que RICE pero más ágil para priorización inicial.
+            </p>
+          </div>
+
+          <h2>MoSCoW: priorización por categorías</h2>
+          <ul>
+            <li>
+              <strong>Must Have:</strong> requisito no negociable. Sin esto, el
+              producto no funciona o no puede ser lanzado.
+            </li>
+            <li>
+              <strong>Should Have:</strong> importante y con alto valor, pero la
+              ausencia no bloquea el lanzamiento.
+            </li>
+            <li>
+              <strong>Could Have:</strong> mejoras deseables que se incluyen
+              sólo si sobra capacidad.
+            </li>
+            <li>
+              <strong>Won't Have (this time):</strong> deliberadamente excluido
+              de este ciclo. No descartado para siempre, sino pospuesto
+              explícitamente.
+            </li>
+          </ul>
+          <div class="warning-box">
+            <div class="warn-label">Trampa de MoSCoW</div>
+            <p>
+              El error más común es que el 80% del backlog termine en "Must
+              Have" porque el equipo o los stakeholders no quieren comprometerse
+              con un alcance reducido. MoSCoW sólo funciona si existe la
+              disciplina de mantener los "Must Have" genuinamente no negociables
+              y aceptar que los "Won't Have" no se harán en este ciclo.
+            </p>
+          </div>
+
+          <h2>Modelo Kano: priorización por satisfacción del usuario</h2>
+          <div class="framework-box">
+            <div class="fw-label">Framework</div>
+            <h4>Modelo Kano</h4>
+            <p>
+              Noriaki Kano propone clasificar las funcionalidades según cómo
+              afectan la satisfacción del usuario:
+            </p>
+            <p>
+              <strong>Must-be (básicas):</strong> expectativas mínimas. Su
+              ausencia causa insatisfacción extrema, pero su presencia no genera
+              satisfacción adicional. Los usuarios no las piden porque asumen
+              que están.
+            </p>
+            <p>
+              <strong>One-dimensional (rendimiento):</strong> más es mejor.
+              Directamente correlacionadas con satisfacción. Velocidad de carga,
+              precio, almacenamiento disponible.
+            </p>
+            <p>
+              <strong>Attractive (delighters):</strong> nadie las esperaba, pero
+              cuando aparecen generan encantamiento. Son fuente de
+              diferenciación y word-of-mouth.
+            </p>
+            <p>
+              <strong>Indifferent (indiferentes):</strong> no afectan la
+              satisfacción en ninguna dirección. Representan trabajo
+              desperdiciado.
+            </p>
+            <p>
+              La implicación para el PM: asegurar las básicas, optimizar las de
+              rendimiento para el segmento correcto, y buscar activamente
+              delighters que ningún competidor haya imaginado.
+            </p>
+          </div>
+
+          <h2>Cost of Delay: priorización por urgencia económica</h2>
+          <p>
+            Desarrollado por Don Reinertsen, el Cost of Delay (CoD) pregunta:
+            ¿cuánto valor económico se pierde por cada unidad de tiempo que se
+            retrasa esta iniciativa? Es una aproximación más sofisticada que los
+            frameworks anteriores porque incorpora el tiempo explícitamente.
+          </p>
+          <p>
+            Una iniciativa con bajo impacto pero alta urgencia temporal (por
+            ejemplo, una corrección de seguridad o una integración que expira)
+            puede tener un CoD muy alto y debe priorizarse sobre iniciativas de
+            mayor impacto estimado pero sin urgencia temporal.
+          </p>
+
+          <h3>Actividades de aprendizaje</h3>
+          <div class="exercise-box">
+            <div class="exercise-header" onclick="toggleExercise(this)">
+              <span class="exercise-tag tag-intermediate">Intermedio</span>
+              <span class="exercise-title">Ejercicio de priorización RICE</span>
+              <span class="exercise-toggle">▾</span>
+            </div>
+            <div class="exercise-content">
+              <p>
+                Tienes las siguientes cuatro iniciativas para el próximo
+                trimestre. Aplica RICE scoring y determina el orden de
+                prioridad:
+              </p>
+              <ul>
+                <li>
+                  A) Integración con Google Calendar (3.000 usuarios
+                  afectados/mes, impacto 2, confianza 80%, esfuerzo 3
+                  personas-mes)
+                </li>
+                <li>
+                  B) Mejora del onboarding para nuevos usuarios (8.000
+                  usuarios/mes, impacto 1, confianza 60%, esfuerzo 2
+                  personas-mes)
+                </li>
+                <li>
+                  C) Modo offline (1.500 usuarios/mes, impacto 3, confianza 50%,
+                  esfuerzo 5 personas-mes)
+                </li>
+                <li>
+                  D) Notificaciones push personalizadas (10.000 usuarios/mes,
+                  impacto 1, confianza 90%, esfuerzo 1 persona-mes)
+                </li>
+              </ul>
+              <p>
+                Calcula el RICE score de cada iniciativa y ordénalas. Luego
+                discute: ¿el resultado coincide con tu intuición inicial? ¿En
+                qué iniciativa cambiarías los supuestos para invertir el orden?
+              </p>
+            </div>
+          </div>
+          <div class="exercise-box">
+            <div class="exercise-header" onclick="toggleExercise(this)">
+              <span class="exercise-tag tag-advanced">Avanzado</span>
+              <span class="exercise-title"
+                >Pensamiento de producto: defender una priorización</span
+              >
+              <span class="exercise-toggle">▾</span>
+            </div>
+            <div class="exercise-content">
+              <p>
+                Un stakeholder de ventas insiste en que la integración con
+                Salesforce debe ser la prioridad número 1 del trimestre porque
+                "hay tres deals bloqueados por esta funcionalidad". Tu análisis
+                RICE muestra que tiene el score más bajo del backlog.
+              </p>
+              <ul>
+                <li>
+                  ¿Cómo estructurarías la conversación con el stakeholder de
+                  ventas?
+                </li>
+                <li>
+                  ¿Qué información adicional necesitarías para tomar la decisión
+                  final?
+                </li>
+                <li>
+                  ¿En qué circunstancias el argumento del stakeholder podría ser
+                  correcto a pesar del RICE score bajo?
+                </li>
+                <li>¿Cómo comunicarías la decisión final sea cual sea?</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="checklist">
+            <div class="checklist-title">Checklist de dominio — Módulo 07</div>
+            <label class="checklist-item"
+              ><input type="checkbox" /> Puedo calcular RICE score y explicar
+              cada componente.</label
+            >
+            <label class="checklist-item"
+              ><input type="checkbox" /> Conozco al menos 4 frameworks de
+              priorización y cuándo usar cada uno.</label
+            >
+            <label class="checklist-item"
+              ><input type="checkbox" /> Entiendo las limitaciones de cada
+              framework.</label
+            >
+            <label class="checklist-item"
+              ><input type="checkbox" /> Puedo aplicar el modelo Kano para
+              clasificar funcionalidades.</label
+            >
+            <label class="checklist-item"
+              ><input type="checkbox" /> Sé defender una decisión de
+              priorización ante stakeholders con argumentos
+              estructurados.</label
+            >
+          </div>
+
+          <div class="module-nav">
+            <button class="module-nav-btn" onclick="showSection('m06')">
+              <div class="nav-dir">← Anterior</div>
+              <div class="nav-title">Ideación y solución</div>
+            </button>
+            <button class="module-nav-btn next" onclick="showSection('m08')">
+              <div class="nav-dir">Siguiente →</div>
+              <div class="nav-title">Roadmap de producto</div>
+            </button>
+          </div>
+        </section>
+
+        <!-- MÓDULO 08 -->
+        <section class="section" id="m08">
+          <h1 class="section-title">Roadmap de producto</h1>
+          <p class="section-sub">
+            Qué es un roadmap, cómo construirlo, cómo comunicarlo y cómo
+            mantenerlo vivo como herramienta estratégica sin convertirlo en una
+            trampa de compromisos.
+          </p>
+
+          <h2>El roadmap como herramienta de comunicación</h2>
+          <div class="definition">
+            <div class="def-label">Definición</div>
+            <p>
+              Un roadmap de producto es una representación visual de la
+              dirección estratégica del producto en el tiempo. No es un
+              calendario de entregables ni una lista de funcionalidades
+              comprometidas; es una articulación de las apuestas estratégicas
+              del equipo y las hipótesis de valor que se van a probar en cada
+              período.
+            </p>
+          </div>
+          <p>
+            La distinción entre roadmap como estrategia y roadmap como
+            compromiso es fundamental. Un roadmap que se trata como un contrato
+            genera disfunción: el equipo optimiza para entregar lo planeado en
+            lugar de para aprender y generar valor, y cualquier cambio se vive
+            como un fracaso en lugar de como evidencia de aprendizaje.
+          </p>
+
+          <h2>Tipos de roadmap</h2>
+          <div class="key-concepts-grid">
+            <div class="concept-card">
+              <div class="concept-name">Roadmap basado en funcionalidades</div>
+              <p>
+                Enumera qué se construirá y cuándo. Útil para comunicar a ventas
+                y clientes, pero crea compromisos rígidos que dificultan la
+                adaptación.
+              </p>
+            </div>
+            <div class="concept-card">
+              <div class="concept-name">
+                Roadmap basado en resultados (Now/Next/Later)
+              </div>
+              <p>
+                Organiza las iniciativas por horizonte temporal sin
+                comprometerse con fechas. Permite priorización continua y
+                adaptación. El más recomendado para equipos ágiles.
+              </p>
+            </div>
+            <div class="concept-card">
+              <div class="concept-name">Roadmap de objetivos (OKR roadmap)</div>
+              <p>
+                Conecta cada iniciativa con los OKRs del trimestre o año. Hace
+                explícito por qué se hace cada cosa y facilita la conversación
+                estratégica.
+              </p>
+            </div>
+            <div class="concept-card">
+              <div class="concept-name">Roadmap de temas estratégicos</div>
+              <p>
+                Organiza el trabajo por áreas temáticas en lugar de
+                funcionalidades. "Mejorar la retención de nuevos usuarios",
+                "expandir al segmento enterprise".
+              </p>
+            </div>
+          </div>
+
+          <h2>El framework Now/Next/Later</h2>
+          <div class="framework-box">
+            <div class="fw-label">Framework</div>
+            <h4>Now / Next / Later</h4>
+            <p>
+              <strong>Now (Ahora):</strong> lo que el equipo está trabajando en
+              este momento. Nivel de detalle alto: bien definido, estimado, en
+              diseño o desarrollo.
+            </p>
+            <p>
+              <strong>Next (Próximo):</strong> lo que viene después de Now.
+              Nivel de detalle medio: la hipótesis está clara, la solución en
+              exploración, las dependencias identificadas.
+            </p>
+            <p>
+              <strong>Later (Más adelante):</strong> iniciativas en el horizonte
+              pero aún en evaluación estratégica. Nivel de detalle bajo: sólo la
+              dirección y el "por qué" estratégico, sin compromiso de solución
+              específica.
+            </p>
+            <p>
+              La ventaja de este formato es que las iniciativas de "Later"
+              pueden cambiar completamente sin generar expectativas rotas,
+              porque nunca se comprometieron en detalle.
+            </p>
+          </div>
+
+          <h2>Cómo construir un roadmap</h2>
+          <ol>
+            <li>
+              <strong>Partir de la estrategia:</strong> el roadmap debe
+              derivarse de los objetivos estratégicos, no al revés. Primero
+              define hacia dónde vas, luego decide qué iniciativas te llevan
+              allí.
+            </li>
+            <li>
+              <strong>Involucrar al equipo:</strong> el roadmap construido sólo
+              por el PM genera resistencia. El equipo que participa en su
+              construcción se apropia de él.
+            </li>
+            <li>
+              <strong>Conectar cada iniciativa con un "por qué":</strong> cada
+              entrada en el roadmap debe poder responder: ¿qué problema del
+              usuario resuelve? ¿Qué objetivo de negocio avanza?
+            </li>
+            <li>
+              <strong>Mantenerlo vivo:</strong> un roadmap que no se actualiza
+              regularmente pierde credibilidad. La cadencia de revisión depende
+              del ritmo de aprendizaje del equipo.
+            </li>
+            <li>
+              <strong>Adaptar el formato a la audiencia:</strong> el roadmap
+              para ingeniería tiene más detalle técnico; el de ejecutivos
+              muestra el impacto estratégico; el de clientes presenta
+              beneficios, no funcionalidades.
+            </li>
+          </ol>
+
+          <h2>Comunicar el roadmap</h2>
+          <div class="warning-box">
+            <div class="warn-label">El problema de las fechas</div>
+            <p>
+              Los stakeholders externos (ventas, clientes) siempre quieren
+              fechas exactas. El PM debe gestionar esta tensión con honestidad:
+              dar fechas que no puede cumplir destruye la confianza; negarse a
+              dar cualquier señal temporal frustra a quienes necesitan
+              planificar. La solución es dar rangos con niveles explícitos de
+              certeza: "esto está en nuestro roadmap del próximo trimestre con
+              alta confianza", "esto está en nuestra agenda de la primera mitad
+              del año, sujeto a aprendizajes", "esto está en nuestro backlog
+              estratégico pero no tiene fecha".
+            </p>
+          </div>
+
+          <div class="exercise-box">
+            <div class="exercise-header" onclick="toggleExercise(this)">
+              <span class="exercise-tag tag-intermediate">Intermedio</span>
+              <span class="exercise-title"
+                >Construcción de roadmap Now/Next/Later</span
+              >
+              <span class="exercise-toggle">▾</span>
+            </div>
+            <div class="exercise-content">
+              <p>
+                Eres PM de una aplicación de gestión de tareas con 50.000
+                usuarios activos. Tu objetivo del año es aumentar la retención
+                mensual del 40% al 60%. Tienes el siguiente backlog sin
+                priorizar:
+              </p>
+              <ul>
+                <li>Integración con Google Calendar</li>
+                <li>Modo oscuro</li>
+                <li>
+                  Recordatorios inteligentes basados en hábitos del usuario
+                </li>
+                <li>Funcionalidad de colaboración en equipo</li>
+                <li>Rediseño del onboarding</li>
+                <li>Exportación a Excel</li>
+                <li>App de Apple Watch</li>
+                <li>Sistema de etiquetas y filtros</li>
+              </ul>
+              <p>
+                Construye un roadmap Now/Next/Later justificando cada colocación
+                con su conexión al objetivo de retención.
+              </p>
+            </div>
+          </div>
+
+          <div class="checklist">
+            <div class="checklist-title">Checklist de dominio — Módulo 08</div>
+            <label class="checklist-item"
+              ><input type="checkbox" /> Puedo distinguir un roadmap de
+              compromisos de un roadmap de dirección estratégica.</label
+            >
+            <label class="checklist-item"
+              ><input type="checkbox" /> Conozco los principales tipos de
+              roadmap y cuándo usar cada uno.</label
+            >
+            <label class="checklist-item"
+              ><input type="checkbox" /> Puedo construir un roadmap
+              Now/Next/Later conectado a objetivos.</label
+            >
+            <label class="checklist-item"
+              ><input type="checkbox" /> Sé adaptar el formato del roadmap a
+              distintas audiencias.</label
+            >
+            <label class="checklist-item"
+              ><input type="checkbox" /> Entiendo cómo gestionar la presión de
+              stakeholders por fechas exactas.</label
+            >
+          </div>
+
+          <div class="module-nav">
+            <button class="module-nav-btn" onclick="showSection('m07')">
+              <div class="nav-dir">← Anterior</div>
+              <div class="nav-title">Frameworks de priorización</div>
+            </button>
+            <button class="module-nav-btn next" onclick="showSection('m09')">
+              <div class="nav-dir">Siguiente →</div>
+              <div class="nav-title">Metodologías ágiles</div>
+            </button>
+          </div>
+        </section>
+
+        <!-- MÓDULO 09 -->
+        <section class="section" id="m09">
+          <h1 class="section-title">Metodologías ágiles</h1>
+          <p class="section-sub">
+            Scrum, Kanban, Shape Up y los principios del Manifiesto Ágil
+            aplicados al contexto de producto digital. El rol del PM en equipos
+            ágiles.
+          </p>
+
+          <h2>El Manifiesto Ágil</h2>
+          <p>
+            En 2001, diecisiete desarrolladores de software redactaron el
+            Manifiesto Ágil como reacción a los procesos burocráticos y rígidos
+            del desarrollo de software tradicional. Sus cuatro valores
+            fundamentales siguen siendo la base de toda práctica ágil:
+          </p>
+          <ul>
+            <li>
+              <strong>Individuos e interacciones</strong> sobre procesos y
+              herramientas
+            </li>
+            <li>
+              <strong>Software funcionando</strong> sobre documentación
+              exhaustiva
+            </li>
+            <li>
+              <strong>Colaboración con el cliente</strong> sobre negociación
+              contractual
+            </li>
+            <li><strong>Respuesta al cambio</strong> sobre seguir un plan</li>
+          </ul>
+          <p>
+            El PM que entiende estos valores en profundidad —no como slogan sino
+            como principios operativos— toma decisiones radicalmente distintas
+            que quien sólo conoce los rituales superficiales de Scrum.
+          </p>
+
+          <h2>Scrum</h2>
+          <div class="framework-box">
+            <div class="fw-label">Framework</div>
+            <h4>Scrum: estructura y roles</h4>
+            <p>
+              <strong>Roles:</strong> Product Owner (voz del producto y del
+              usuario, gestiona el backlog), Scrum Master (facilitador del
+              proceso, eliminador de impedimentos), Equipo de desarrollo
+              (auto-organizado, responsable de la entrega).
+            </p>
+            <p>
+              <strong>Artefactos:</strong> Product Backlog (lista priorizada de
+              todo el trabajo de producto), Sprint Backlog (compromisos del
+              sprint actual), Incremento (el trabajo terminado y potencialmente
+              entregable al final del sprint).
+            </p>
+            <p>
+              <strong>Ceremonias:</strong> Sprint Planning (planificación del
+              sprint), Daily Scrum (sincronización diaria, 15 minutos), Sprint
+              Review (demostración a stakeholders), Sprint Retrospective (mejora
+              del proceso del equipo).
+            </p>
+            <p>
+              <strong>Sprint:</strong> iteración de longitud fija (1-4 semanas)
+              al final de la cual se produce un incremento de producto
+              funcionando.
+            </p>
+          </div>
+
+          <h4>El PM como Product Owner en Scrum</h4>
+          <p>
+            En Scrum, el Product Owner es el rol más cercano al PM, pero no son
+            idénticos. El PO en un contexto Scrum puro es principalmente
+            responsable de gestionar el backlog y priorizar las historias de
+            usuario. El PM, en cambio, tiene responsabilidades más amplias de
+            estrategia, investigación de usuario y comunicación con stakeholders
+            que van más allá de lo que Scrum prescribe.
+          </p>
+
+          <h2>Kanban</h2>
+          <p>
+            Kanban es un sistema de gestión de flujo de trabajo que visualiza el
+            trabajo en curso, limita el WIP (Work In Progress) y optimiza el
+            tiempo de ciclo. A diferencia de Scrum, no tiene iteraciones fijas
+            ni roles prescritos: el trabajo fluye continuamente desde la entrada
+            hasta la entrega.
+          </p>
+          <div class="definition">
+            <div class="def-label">Principio Kanban</div>
+            <p>
+              El WIP limit (límite de trabajo en progreso) es el mecanismo más
+              potente de Kanban: al limitar cuántos ítems pueden estar
+              simultáneamente en cada columna del tablero, se fuerza al equipo a
+              terminar antes de empezar, reduciendo el tiempo de ciclo y
+              aumentando la calidad. "Stop starting, start finishing."
+            </p>
+          </div>
+
+          <h2>Shape Up (Basecamp)</h2>
+          <p>
+            Shape Up es la metodología desarrollada por Basecamp que propone
+            ciclos de 6 semanas sin sprints tradicionales. El PM ("shaper")
+            define el problema y las restricciones en un documento de "pitch"
+            antes de entregarlo al equipo, que tiene autonomía total para
+            diseñar e implementar la solución dentro de las restricciones
+            acordadas. Introduce el concepto de "appetite" (apetito de tiempo):
+            cuánto estamos dispuestos a invertir en un problema, que es la
+            inversa del esfuerzo.
+          </p>
+
+          <h2>Historias de usuario</h2>
+          <div class="framework-box">
+            <div class="fw-label">Framework</div>
+            <h4>Estructura de la historia de usuario</h4>
+            <p>
+              <strong>Como</strong> [tipo de usuario],
+              <strong>quiero</strong> [acción o capacidad]
+              <strong>para</strong> [beneficio o resultado esperado].
+            </p>
+            <p>
+              La tercera parte —el "para"— es la más importante y la más
+              frecuentemente omitida. Sin ella, la historia no comunica el valor
+              esperado y el equipo no puede evaluar si la solución implementada
+              realmente lo entrega.
+            </p>
+            <p>
+              Los criterios de aceptación especifican cuándo la historia se
+              considera terminada. Deben ser verificables, no ambiguos y cubrir
+              tanto los flujos exitosos como los casos de error.
+            </p>
+          </div>
+
+          <div class="case-box">
+            <div class="case-label">Ejemplo</div>
+            <h4>Historia de usuario bien construida</h4>
+            <p>
+              <strong>Como</strong> administrador de una cuenta de empresa,
+              <strong>quiero</strong> poder añadir y eliminar usuarios de mi
+              organización sin contactar al equipo de soporte,
+              <strong>para</strong> gestionar el acceso de forma independiente
+              cuando hay rotación de personal y no perder tiempo productivo
+              esperando confirmaciones externas.
+            </p>
+            <p>
+              <strong>Criterios de aceptación:</strong> (1) Puedo añadir un
+              usuario nuevo introduciendo su email, (2) el usuario nuevo recibe
+              un email de invitación en menos de 5 minutos, (3) puedo eliminar
+              un usuario y su acceso se revoca inmediatamente, (4) el sistema
+              muestra un listado actualizado de todos los usuarios activos, (5)
+              si introduzco un email ya registrado, el sistema me avisa antes de
+              proceder.
+            </p>
+          </div>
+
+          <div class="exercise-box">
+            <div class="exercise-header" onclick="toggleExercise(this)">
+              <span class="exercise-tag tag-intermediate">Intermedio</span>
+              <span class="exercise-title"
+                >Escritura de historias de usuario</span
+              >
+              <span class="exercise-toggle">▾</span>
+            </div>
+            <div class="exercise-content">
+              <p>
+                Transforma los siguientes requerimientos en historias de usuario
+                bien estructuradas con criterios de aceptación completos:
+              </p>
+              <ul>
+                <li>"Los usuarios deben poder restablecer su contraseña"</li>
+                <li>"Hay que hacer el dashboard de analytics"</li>
+                <li>"Los usuarios quieren recibir un resumen semanal"</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="checklist">
+            <div class="checklist-title">Checklist de dominio — Módulo 09</div>
+            <label class="checklist-item"
+              ><input type="checkbox" /> Puedo explicar los 4 valores del
+              Manifiesto Ágil con mis propias palabras.</label
+            >
+            <label class="checklist-item"
+              ><input type="checkbox" /> Conozco los roles, artefactos y
+              ceremonias de Scrum.</label
+            >
+            <label class="checklist-item"
+              ><input type="checkbox" /> Entiendo la diferencia entre Scrum y
+              Kanban y cuándo usar cada uno.</label
+            >
+            <label class="checklist-item"
+              ><input type="checkbox" /> Puedo escribir historias de usuario con
+              criterios de aceptación completos.</label
+            >
+            <label class="checklist-item"
+              ><input type="checkbox" /> Entiendo el rol del PM/PO en un equipo
+              ágil.</label
+            >
+          </div>
+
+          <div class="module-nav">
+            <button class="module-nav-btn" onclick="showSection('m08')">
+              <div class="nav-dir">← Anterior</div>
+              <div class="nav-title">Roadmap de producto</div>
+            </button>
+            <button class="module-nav-btn next" onclick="showSection('m10')">
+              <div class="nav-dir">Siguiente →</div>
+              <div class="nav-title">Métricas y OKRs</div>
+            </button>
+          </div>
+        </section>
+
+        <!-- MÓDULO 10 -->
+        <section class="section" id="m10">
+          <h1 class="section-title">Métricas y OKRs</h1>
+          <p class="section-sub">
+            Cómo medir el éxito de un producto: el framework AARRR, las métricas
+            de North Star, los OKRs y la diferencia entre métricas de vanidad y
+            métricas accionables.
+          </p>
+
+          <h2>Por qué las métricas importan</h2>
+          <p>
+            Sin métricas, el PM opera por intuición. La intuición es valiosa
+            —especialmente en etapas tempranas— pero no escala, no es
+            comunicable de forma objetiva y no puede ser desafiada de manera
+            constructiva. Las métricas bien elegidas convierten el juicio
+            subjetivo en conversaciones con evidencia.
+          </p>
+          <div class="warning-box">
+            <div class="warn-label">
+              Métricas de vanidad vs. métricas accionables
+            </div>
+            <p>
+              Las métricas de vanidad son las que se ven bien pero no informan
+              decisiones: usuarios registrados totales, descargas, páginas
+              vistas absolutas. Son fáciles de acumular y difíciles de
+              interpretar. Las métricas accionables revelan si algo cambió y por
+              qué, permitiendo decisiones específicas: tasa de activación en los
+              primeros 7 días, retención al día 30, ingresos por usuario activo,
+              tasa de completado de onboarding.
+            </p>
+          </div>
+
+          <h2>El framework AARRR (Pirate Metrics)</h2>
+          <div class="framework-box">
+            <div class="fw-label">Framework</div>
+            <h4>AARRR: el ciclo de vida del usuario</h4>
+            <p>
+              <strong>Acquisition (Adquisición):</strong> ¿cómo llegan los
+              usuarios a tu producto? Canales, costo de adquisición (CAC), tasa
+              de conversión por canal.
+            </p>
+            <p>
+              <strong>Activation (Activación):</strong> ¿cuántos usuarios tienen
+              una primera experiencia satisfactoria? El "momento aja" donde el
+              usuario comprende el valor. Tasa de completado del onboarding,
+              primeras acciones clave.
+            </p>
+            <p>
+              <strong>Retention (Retención):</strong> ¿los usuarios vuelven? Es
+              la métrica más importante para la mayoría de los productos.
+              Retención en día 1, 7, 30. Análisis de cohortes. Churn rate.
+            </p>
+            <p>
+              <strong>Referral (Referido):</strong> ¿los usuarios recomiendan el
+              producto? Net Promoter Score (NPS), tasa viral (K-factor),
+              invitaciones enviadas vs. aceptadas.
+            </p>
+            <p>
+              <strong>Revenue (Ingresos):</strong> ¿el producto genera valor
+              económico? MRR, ARR, LTV, LTV/CAC ratio, conversion rate de
+              freemium a pago.
+            </p>
+          </div>
+
+          <h2>La North Star Metric</h2>
+          <div class="definition">
+            <div class="def-label">Definición</div>
+            <p>
+              La North Star Metric (NSM) es la métrica única que mejor captura
+              el valor que el producto entrega a sus usuarios y que más
+              directamente predice el crecimiento sostenible del negocio. Es la
+              estrella que orienta todas las decisiones del equipo.
+            </p>
+          </div>
+          <p>Ejemplos de NSM por tipo de producto:</p>
+          <ul>
+            <li>Airbnb: noches reservadas</li>
+            <li>Spotify: tiempo de escucha por usuario activo mensual</li>
+            <li>Facebook (temprano): usuarios activos diarios (DAU)</li>
+            <li>Slack: mensajes enviados por canal activo</li>
+            <li>Amplitude: número de gráficos consultados semanalmente</li>
+          </ul>
+          <p>
+            La NSM debe ser accionable (el equipo puede influir en ella),
+            predictiva (su crecimiento predice el crecimiento del negocio) y
+            comprensible (puede ser explicada a cualquier miembro del equipo en
+            una frase).
+          </p>
+
+          <h2>OKRs: Objectives and Key Results</h2>
+          <div class="framework-box">
+            <div class="fw-label">Framework</div>
+            <h4>OKRs: estructura y principios</h4>
+            <p>
+              <strong>Objective:</strong> descripción cualitativa, inspiradora y
+              ambiciosa de lo que se quiere lograr. No contiene números.
+              Ejemplo: "Convertirnos en la herramienta imprescindible del equipo
+              de ventas".
+            </p>
+            <p>
+              <strong>Key Results:</strong> métricas específicas y verificables
+              que definen qué significaría alcanzar el Objetivo. Entre 2 y 5 por
+              Objetivo. Ejemplo: "Aumentar el NPS en el segmento de ventas de 32
+              a 50", "Reducir el tiempo de setup de la integración con CRM de 2
+              horas a 20 minutos", "Lograr que el 70% de los equipos de ventas
+              usen la herramienta al menos 3 veces por semana".
+            </p>
+            <p>
+              <strong>Principios clave:</strong> los OKRs deben ser ambiciosos
+              (el 70% de logro es un éxito), no deben confundirse con tareas (un
+              KR no es "hacer X", es "alcanzar Y"), y deben ser de resultado
+              (outputs), no de actividad (inputs).
+            </p>
+          </div>
+
+          <div class="case-box">
+            <div class="case-label">Ejemplo</div>
+            <h4>OKR de producto mal y bien formulado</h4>
+            <p>
+              <strong>Mal formulado:</strong> O: "Mejorar la experiencia de
+              usuario". KR1: "Lanzar el rediseño del dashboard". KR2: "Aumentar
+              el NPS". KR3: "Hacer 10 entrevistas de usuario".
+            </p>
+            <p>
+              <strong>Por qué está mal:</strong> el objetivo es vago, los KRs
+              son tareas (KR1, KR3) o sin número objetivo (KR2).
+            </p>
+            <p>
+              <strong>Bien formulado:</strong> O: "Que los nuevos usuarios
+              comprendan el valor del producto en su primera sesión". KR1:
+              "Aumentar la tasa de completado del onboarding del 35% al 60%".
+              KR2: "Reducir el time-to-first-value de 15 minutos a 5 minutos".
+              KR3: "Aumentar la retención al día 7 del 20% al 35%".
+            </p>
+          </div>
+
+          <h3>Actividades de aprendizaje</h3>
+          <div class="exercise-box">
+            <div class="exercise-header" onclick="toggleExercise(this)">
+              <span class="exercise-tag tag-advanced">Avanzado</span>
+              <span class="exercise-title"
+                >Definición de North Star y OKRs</span
+              >
+              <span class="exercise-toggle">▾</span>
+            </div>
+            <div class="exercise-content">
+              <p>
+                Eres PM de una plataforma de e-learning para programadores con
+                80.000 usuarios registrados y 15.000 activos mensuales. Ingresos
+                principalmente por suscripción mensual:
+              </p>
+              <ul>
+                <li>
+                  Define tu North Star Metric. Justifica por qué la elegiste
+                  sobre otras alternativas.
+                </li>
+                <li>
+                  Diseña un OKR para el próximo trimestre orientado a mejorar la
+                  retención.
+                </li>
+                <li>Diseña un OKR orientado a la monetización.</li>
+                <li>
+                  ¿Qué métricas del AARRR serían las más relevantes para esta
+                  plataforma?
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="checklist">
+            <div class="checklist-title">Checklist de dominio — Módulo 10</div>
+            <label class="checklist-item"
+              ><input type="checkbox" /> Puedo distinguir métricas de vanidad de
+              métricas accionables con ejemplos.</label
+            >
+            <label class="checklist-item"
+              ><input type="checkbox" /> Conozco y puedo aplicar el framework
+              AARRR a un producto dado.</label
+            >
+            <label class="checklist-item"
+              ><input type="checkbox" /> Puedo definir la North Star Metric de
+              un producto y justificar la elección.</label
+            >
+            <label class="checklist-item"
+              ><input type="checkbox" /> Sé escribir OKRs bien formulados
+              (objetivos inspiradores, KRs de resultado, con número).</label
+            >
+            <label class="checklist-item"
+              ><input type="checkbox" /> Entiendo la diferencia entre un KR de
+              resultado y una tarea.</label
+            >
+          </div>
+
+          <div class="module-nav">
+            <button class="module-nav-btn" onclick="showSection('m09')">
+              <div class="nav-dir">← Anterior</div>
+              <div class="nav-title">Metodologías ágiles</div>
+            </button>
+            <button class="module-nav-btn next" onclick="showSection('m11')">
+              <div class="nav-dir">Siguiente →</div>
+              <div class="nav-title">Go-to-Market</div>
+            </button>
+          </div>
+        </section>
+
+        <!-- MÓDULO 11 -->
+        <section class="section" id="m11">
+          <h1 class="section-title">Go-to-Market y lanzamiento</h1>
+          <p class="section-sub">
+            Estrategia de lanzamiento de nuevas funcionalidades y productos:
+            segmentación de adopción, comunicación, canales, métricas de
+            lanzamiento y gestión de riesgos.
+          </p>
+
+          <h2>El lanzamiento como experimento</h2>
+          <p>
+            Todo lanzamiento es una hipótesis: "creemos que este grupo de
+            usuarios adoptará esta funcionalidad de esta manera". Tratarlo como
+            un experimento —con hipótesis clara, criterio de éxito definido y
+            plan de respuesta ante distintos escenarios— cambia radicalmente la
+            cultura del equipo respecto a los lanzamientos.
+          </p>
+
+          <h2>Tipos de lanzamiento</h2>
+          <div class="key-concepts-grid">
+            <div class="concept-card">
+              <div class="concept-name">Feature flag / lanzamiento gradual</div>
+              <p>
+                La funcionalidad se activa para un porcentaje creciente de
+                usuarios. Permite detectar problemas antes de afectar a toda la
+                base y hacer rollback inmediato.
+              </p>
+            </div>
+            <div class="concept-card">
+              <div class="concept-name">Beta cerrado</div>
+              <p>
+                Invitación a un grupo seleccionado de usuarios early adopters.
+                Genera feedback temprano y comunidad de evangelizadores.
+              </p>
+            </div>
+            <div class="concept-card">
+              <div class="concept-name">Lanzamiento geográfico</div>
+              <p>
+                Se despliega en un mercado piloto antes de expansión global.
+                Controla variables y permite ajustes localizados.
+              </p>
+            </div>
+            <div class="concept-card">
+              <div class="concept-name">Big bang</div>
+              <p>
+                Lanzamiento simultáneo para todos los usuarios. Mayor impacto de
+                marketing pero mayor riesgo operativo. Reservado para momentos
+                de alto perfil estratégico.
+              </p>
+            </div>
+          </div>
+
+          <h2>La estrategia Go-to-Market (GTM)</h2>
+          <div class="framework-box">
+            <div class="fw-label">Framework</div>
+            <h4>Componentes de la estrategia GTM</h4>
+            <p>
+              <strong>Segmento objetivo:</strong> ¿a qué perfil de usuario o
+              cliente va dirigido este lanzamiento? No a todos, sino al segmento
+              más receptivo y de mayor valor estratégico.
+            </p>
+            <p>
+              <strong>Propuesta de valor:</strong> ¿qué problema específico
+              resuelve y cómo se comunica en el lenguaje del usuario? No
+              características técnicas, sino beneficios concretos.
+            </p>
+            <p>
+              <strong>Canales:</strong> ¿cómo se entera el usuario de la nueva
+              funcionalidad o producto? Email, notificación in-app, blog, RRSS,
+              relaciones públicas, fuerza de ventas.
+            </p>
+            <p>
+              <strong>Precio y packaging:</strong> ¿en qué plan o tier se
+              incluye? ¿Cambia el modelo de precios?
+            </p>
+            <p>
+              <strong>Habilitación de ventas y soporte:</strong> ¿tiene el
+              equipo de CS y ventas toda la información para responder preguntas
+              y manejar objeciones?
+            </p>
+            <p>
+              <strong>Métricas de éxito:</strong> ¿cómo sabremos en 30-90 días
+              si el lanzamiento fue exitoso?
+            </p>
+          </div>
+
+          <h2>La comunicación del lanzamiento</h2>
+          <p>
+            La regla de comunicación para lanzamientos de producto es hablar de
+            beneficios, no de características. "Exportar a PDF" es una
+            característica; "compartir tu progreso con tu equipo en segundos" es
+            el beneficio. Los usuarios no compran características; compran
+            transformaciones en su vida o trabajo.
+          </p>
+
+          <h2>Gestión de riesgos del lanzamiento</h2>
+          <div class="warning-box">
+            <div class="warn-label">Pre-mortem del lanzamiento</div>
+            <p>
+              Antes de cualquier lanzamiento significativo, el PM debería
+              facilitar un "pre-mortem": imaginar que han pasado 6 meses y el
+              lanzamiento fue un fracaso completo. ¿Qué salió mal? Este
+              ejercicio revela riesgos que el optimismo del equipo suele
+              invisibilizar y permite diseñar planes de contingencia antes de
+              que sean urgentes.
+            </p>
+          </div>
+
+          <div class="exercise-box">
+            <div class="exercise-header" onclick="toggleExercise(this)">
+              <span class="exercise-tag tag-advanced">Avanzado</span>
+              <span class="exercise-title">Plan de lanzamiento completo</span>
+              <span class="exercise-toggle">▾</span>
+            </div>
+            <div class="exercise-content">
+              <p>
+                Vas a lanzar una nueva funcionalidad de IA en tu app de
+                productividad: un asistente que organiza automáticamente las
+                tareas del usuario basándose en su historial y sus fechas
+                límite. El lanzamiento está programado para dentro de 6 semanas.
+                Diseña:
+              </p>
+              <ul>
+                <li>Segmento de lanzamiento inicial y justificación</li>
+                <li>Tipo de lanzamiento y estrategia gradual</li>
+                <li>Mensajes clave para cada canal (email, in-app, blog)</li>
+                <li>Métricas de éxito a 30 días</li>
+                <li>Top 3 riesgos y plan de contingencia para cada uno</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="module-nav">
+            <button class="module-nav-btn" onclick="showSection('m10')">
+              <div class="nav-dir">← Anterior</div>
+              <div class="nav-title">Métricas y OKRs</div>
+            </button>
+            <button class="module-nav-btn next" onclick="showSection('m12')">
+              <div class="nav-dir">Siguiente →</div>
+              <div class="nav-title">Stakeholders y comunicación</div>
+            </button>
+          </div>
+        </section>
+
+        <!-- MÓDULO 12 -->
+        <section class="section" id="m12">
+          <h1 class="section-title">Stakeholders y comunicación</h1>
+          <p class="section-sub">
+            Gestión de stakeholders, alineación organizacional, comunicación
+            ascendente y descendente, y el arte de decir no sin destruir
+            relaciones.
+          </p>
+
+          <h2>El ecosistema de stakeholders del PM</h2>
+          <p>
+            El PM opera en un entorno de múltiples stakeholders con intereses
+            parcialmente alineados y frecuentemente en tensión. Comprender este
+            ecosistema —quiénes son, qué necesitan, cómo se relacionan con el
+            producto— es una competencia tan importante como cualquier framework
+            de priorización.
+          </p>
+
+          <div class="key-concepts-grid">
+            <div class="concept-card">
+              <div class="concept-name">CEO / Fundadores</div>
+              <p>
+                Foco en visión, crecimiento y valor de negocio. Necesitan
+                confianza en que el PM tiene el mando del producto.
+                Comunicación: impacto, dirección estratégica, riesgos.
+              </p>
+            </div>
+            <div class="concept-card">
+              <div class="concept-name">Ingeniería</div>
+              <p>
+                Necesitan claridad de requerimientos, contexto de decisiones y
+                respeto por las estimaciones técnicas. Comunicación: problema,
+                no solución; contexto, no órdenes.
+              </p>
+            </div>
+            <div class="concept-card">
+              <div class="concept-name">Diseño / UX</div>
+              <p>
+                Colaboradores en la definición de la experiencia. Necesitan
+                espacio para explorar, feedback constructivo y alineación en la
+                comprensión del usuario.
+              </p>
+            </div>
+            <div class="concept-card">
+              <div class="concept-name">Ventas / CS</div>
+              <p>
+                Tienen contacto directo con usuarios y clientes. Fuente
+                invaluable de feedback cualitativo, pero con tendencia a pedir
+                funcionalidades específicas en lugar de reportar problemas.
+              </p>
+            </div>
+            <div class="concept-card">
+              <div class="concept-name">Marketing</div>
+              <p>
+                Necesitan el roadmap con suficiente anticipación para planificar
+                campañas. Foco en beneficios, no en características técnicas.
+                Aliados en el lanzamiento.
+              </p>
+            </div>
+            <div class="concept-card">
+              <div class="concept-name">Legal / Finanzas</div>
+              <p>
+                Stakeholders de compliance y riesgo. Deben ser involucrados
+                temprano en iniciativas que afectan privacidad, regulaciones o
+                modelos de negocio.
+              </p>
+            </div>
+          </div>
+
+          <h2>El mapa de stakeholders</h2>
+          <div class="framework-box">
+            <div class="fw-label">Framework</div>
+            <h4>Matriz de poder e interés</h4>
+            <p>
+              La matriz clásica de gestión de stakeholders clasifica a cada
+              actor en dos dimensiones:
+            </p>
+            <p>
+              <strong>Poder:</strong> capacidad de influir en las decisiones del
+              equipo o bloquear iniciativas.
+            </p>
+            <p>
+              <strong>Interés:</strong> grado en que se ven afectados por las
+              decisiones del PM.
+            </p>
+            <p>
+              Las estrategias resultantes:
+              <strong>alto poder/alto interés</strong> → gestión cercana y
+              comunicación frecuente; <strong>alto poder/bajo interés</strong> →
+              mantener satisfechos con actualizaciones periódicas;
+              <strong>bajo poder/alto interés</strong> → mantener informados;
+              <strong>bajo poder/bajo interés</strong> → monitorear sin
+              inversión excesiva de tiempo.
+            </p>
+          </div>
+
+          <h2>El arte de decir no</h2>
+          <p>
+            El PM debe decir "no" muchas veces al día. La forma en que lo hace
+            determina la calidad de sus relaciones con stakeholders. Un "no"
+            bien dado preserva la confianza; un "no" mal dado acumula
+            resentimiento que eventualmente se convierte en resistencia política
+            a las iniciativas del PM.
+          </p>
+          <div class="case-box">
+            <div class="case-label">Técnica</div>
+            <h4>El "no por ahora" con contexto</h4>
+            <p>
+              La estructura más efectiva: (1) Reconocer el valor de la solicitud
+              con genuinidad, (2) explicar el contexto de por qué no encaja en
+              este momento, (3) clarificar qué condiciones cambiarían la
+              decisión, (4) comprometerse con una revisión en el tiempo.
+              Ejemplo: "Entiendo que esta integración desbloqueará tres deals.
+              En este momento estamos enfocados en mejorar la retención porque
+              es lo que mejor predice nuestro crecimiento a 12 meses. Si
+              logramos aumentar la retención al 60% en Q2, tendremos el
+              presupuesto para la integración en Q3. ¿Podemos revisar esto
+              juntos en julio?"
+            </p>
+          </div>
+
+          <h2>Comunicación ascendente: reportar a liderazgo</h2>
+          <p>
+            Los ejecutivos tienen tiempo limitado y operan con alta
+            incertidumbre. La comunicación ascendente efectiva del PM sigue
+            estas reglas:
+          </p>
+          <ul>
+            <li>
+              <strong>Bottom line up front (BLUF):</strong> la conclusión
+              primero, el detalle después
+            </li>
+            <li>
+              <strong>Métricas, no actividades:</strong> "la retención subió 8
+              puntos" vs. "lanzamos 3 funcionalidades nuevas"
+            </li>
+            <li>
+              <strong>Riesgos proactivos:</strong> no esperar que el ejecutivo
+              descubra los problemas; comunicarlos junto con la mitigación
+              propuesta
+            </li>
+            <li>
+              <strong>Preguntas claras:</strong> si necesitas una decisión,
+              pídesla explícitamente
+            </li>
+          </ul>
+
+          <div class="exercise-box">
+            <div class="exercise-header" onclick="toggleExercise(this)">
+              <span class="exercise-tag tag-advanced">Avanzado</span>
+              <span class="exercise-title"
+                >Roleplay: gestión de stakeholder difícil</span
+              >
+              <span class="exercise-toggle">▾</span>
+            </div>
+            <div class="exercise-content">
+              <p>
+                El director comercial te escribe: "Tenemos que priorizar la
+                integración con HubSpot esta semana. Tengo tres clientes
+                enterprise que se irán si no lo tenemos en 30 días. Esto es
+                prioritario sobre todo lo demás." Tu equipo está a mitad de una
+                iniciativa crítica de seguridad que no puede interrumpirse.
+              </p>
+              <ul>
+                <li>Diseña la respuesta que enviarías al director comercial</li>
+                <li>
+                  ¿Cómo evaluarías si realmente hay un riesgo de churn o es
+                  exageración negociadora?
+                </li>
+                <li>
+                  ¿Qué opciones intermedias explorarías para atender la urgencia
+                  sin destruir el sprint actual?
+                </li>
+                <li>¿Cuándo y cómo escalarías si el desacuerdo persiste?</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="module-nav">
+            <button class="module-nav-btn" onclick="showSection('m11')">
+              <div class="nav-dir">← Anterior</div>
+              <div class="nav-title">Go-to-Market</div>
+            </button>
+            <button class="module-nav-btn next" onclick="showSection('m13')">
+              <div class="nav-dir">Siguiente →</div>
+              <div class="nav-title">Liderazgo sin autoridad</div>
+            </button>
+          </div>
+        </section>
+
+        <!-- MÓDULO 13 -->
+        <section class="section" id="m13">
+          <h1 class="section-title">Liderazgo sin autoridad</h1>
+          <p class="section-sub">
+            Cómo el PM influye, inspira y moviliza a equipos y organizaciones
+            sin autoridad jerárquica formal.
+          </p>
+
+          <h2>La paradoja del liderazgo del PM</h2>
+          <p>
+            El PM es responsable del éxito de un producto pero no tiene
+            autoridad sobre ninguno de los equipos que lo construyen. Esta
+            paradoja —responsabilidad sin control— es la condición normal del
+            rol y define todas sus competencias de liderazgo. El PM que lo
+            resuelve con autoridad informal —confianza, credibilidad, visión— es
+            extraordinario; el que lo resuelve con política y jerarquía eventual
+            es mediocre.
+          </p>
+
+          <h2>Fuentes de influencia del PM</h2>
+          <ul>
+            <li>
+              <strong>Credibilidad de conocimiento:</strong> el PM que conoce
+              profundamente al usuario, el mercado y los datos es escuchado
+              porque sabe de lo que habla
+            </li>
+            <li>
+              <strong>Claridad de visión:</strong> articular con precisión hacia
+              dónde va el producto y por qué genera alineación voluntaria
+            </li>
+            <li>
+              <strong>Confianza ganada:</strong> cumplir lo prometido, ser
+              transparente con los problemas, reconocer errores — estas acciones
+              acumulan crédito de confianza que se puede invertir en decisiones
+              difíciles
+            </li>
+            <li>
+              <strong>Escucha activa:</strong> los ingenieros y diseñadores que
+              sienten que sus perspectivas son genuinamente consideradas
+              colaboran de forma cualitativamente diferente
+            </li>
+            <li>
+              <strong>Decisividad:</strong> paradójicamente, tomar decisiones
+              claras —incluso impopulares— construye más confianza que la
+              indecisión por consenso
+            </li>
+          </ul>
+
+          <h2>El PM como facilitador estratégico</h2>
+          <p>
+            En el modelo más maduro, el PM no toma todas las decisiones sino que
+            diseña los procesos por los cuales el equipo toma buenas decisiones.
+            Facilita la claridad de problema, asegura que la evidencia está
+            disponible, gestiona los sesgos cognitivos del grupo y preserva el
+            espacio para el debate productivo antes de converger.
+          </p>
+
+          <h2>Manejo del conflicto</h2>
+          <p>
+            El conflicto en equipos de producto es inevitable y, cuando se
+            gestiona bien, es productivo. Las dos dimensiones del conflicto que
+            el PM debe navegar:
+          </p>
+          <ul>
+            <li>
+              <strong>Conflicto cognitivo</strong> (desacuerdo sobre hechos,
+              interpretaciones, prioridades): deseable y a preservar. El PM que
+              silencia el debate cognitivo empobrece la toma de decisiones.
+            </li>
+            <li>
+              <strong>Conflicto relacional</strong> (tensión interpersonal,
+              falta de respeto): destructivo y a gestionar rápidamente. El PM
+              debe intervenir antes de que contamine la colaboración.
+            </li>
+          </ul>
+
+          <div class="framework-box">
+            <div class="fw-label">Principio</div>
+            <h4>Disagree and commit</h4>
+            <p>
+              Amazon popularizó este principio que captura la mecánica sana del
+              desacuerdo en organizaciones de producto: cada miembro del equipo
+              tiene derecho y responsabilidad de expresar su desacuerdo con
+              evidencia antes de una decisión. Una vez que la decisión es
+              tomada, todo el equipo se compromete con su ejecución con la misma
+              energía que si hubiera sido su propia propuesta. El desacuerdo
+              abierto antes de la decisión es constructivo; el sabotaje pasivo
+              después es destructivo.
+            </p>
+          </div>
+
+          <h2>Construcción de cultura de producto</h2>
+          <p>
+            Los mejores PMs no sólo ejecutan bien el ciclo de
+            descubrimiento-entrega: construyen culturas donde la curiosidad
+            sobre el usuario, el rigor analítico y la tolerancia al fracaso
+            experimental son la norma, no la excepción. Esta cultura se
+            construye con comportamientos consistentes del PM en el tiempo: cómo
+            celebra los aprendizajes (no sólo los éxitos), cómo trata las
+            hipótesis refutadas (como victoria epistémica, no como fracaso),
+            cómo invita al equipo a cuestionar sus propias decisiones.
+          </p>
+
+          <div class="exercise-box">
+            <div class="exercise-header" onclick="toggleExercise(this)">
+              <span class="exercise-tag tag-advanced">Avanzado</span>
+              <span class="exercise-title">Dilema de liderazgo</span>
+              <span class="exercise-toggle">▾</span>
+            </div>
+            <div class="exercise-content">
+              <p>
+                Tu tech lead cree firmemente que la arquitectura técnica
+                propuesta para la nueva funcionalidad es incorrecta y generará
+                deuda técnica masiva en 6 meses. El equipo de negocio quiere
+                lanzar en 8 semanas. Tú, como PM, crees que el tech lead tiene
+                razón pero el negocio no puede esperar más.
+              </p>
+              <ul>
+                <li>¿Cómo estructuras la conversación con ambas partes?</li>
+                <li>
+                  ¿Qué información adicional necesitarías para tomar la
+                  decisión?
+                </li>
+                <li>¿Qué opciones intermedias explorarías?</li>
+                <li>
+                  ¿Cómo documentas la decisión final para proteger al equipo si
+                  la predicción del tech lead se cumple?
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="checklist">
+            <div class="checklist-title">Checklist de dominio — Módulo 13</div>
+            <label class="checklist-item"
+              ><input type="checkbox" /> Puedo explicar las fuentes de
+              influencia del PM sin autoridad jerárquica.</label
+            >
+            <label class="checklist-item"
+              ><input type="checkbox" /> Entiendo la diferencia entre conflicto
+              cognitivo y relacional.</label
+            >
+            <label class="checklist-item"
+              ><input type="checkbox" /> Conozco y puedo aplicar el principio
+              "disagree and commit".</label
+            >
+            <label class="checklist-item"
+              ><input type="checkbox" /> Puedo describir qué comportamientos
+              construyen confianza con el equipo de ingeniería.</label
+            >
+            <label class="checklist-item"
+              ><input type="checkbox" /> Entiendo el rol del PM como constructor
+              de cultura, no sólo de producto.</label
+            >
+          </div>
+
+          <div class="summary-box">
+            <div class="sum-label">Resumen ejecutivo</div>
+            <p>
+              El PM ejerce liderazgo sin autoridad a través de la credibilidad,
+              la claridad de visión y la confianza acumulada en el tiempo.
+              Gestiona el conflicto preservando el debate cognitivo productivo y
+              conteniendo el conflicto relacional destructivo. En su versión más
+              madura, el PM no sólo toma buenas decisiones sino que construye
+              equipos capaces de tomar buenas decisiones de forma autónoma.
+            </p>
+          </div>
+
+          <div class="module-nav">
+            <button class="module-nav-btn" onclick="showSection('m12')">
+              <div class="nav-dir">← Anterior</div>
+              <div class="nav-title">Stakeholders y comunicación</div>
+            </button>
+            <button
+              class="module-nav-btn next"
+              onclick="showSection('proyecto')"
+            >
+              <div class="nav-dir">Siguiente →</div>
+              <div class="nav-title">Proyecto integrador</div>
+            </button>
+          </div>
+        </section>
+
+        <!-- PROYECTO INTEGRADOR -->
+        <section class="section" id="proyecto">
+          <h1 class="section-title">Proyecto integrador</h1>
+          <p class="section-sub">
+            Caso práctico completo: diseño y gestión de un producto digital de
+            principio a fin, aplicando todos los conceptos del manual.
+          </p>
+
+          <h2>El caso: PrimerPaso</h2>
+          <div class="definition">
+            <div class="def-label">Contexto</div>
+            <p>
+              PrimerPaso es una startup argentina de edtech que quiere ayudar a
+              jóvenes de 18-30 años a dar su primer paso en el mercado laboral
+              formal. El CEO tiene una idea inicial: "una app que te ayude a
+              hacer tu primer CV". Tienes el rol de PM desde el día cero. Tu
+              presupuesto inicial: 3 meses de runway con un equipo de 4 personas
+              (1 PM — tú, 1 diseñador, 2 ingenieros).
+            </p>
+          </div>
+
+          <h2>Fase 1: Discovery e investigación</h2>
+          <div class="exercise-box">
+            <div class="exercise-header" onclick="toggleExercise(this)">
+              <span class="exercise-tag tag-advanced">Proyecto</span>
+              <span class="exercise-title"
+                >Ejercicio 1.1: Research inicial</span
+              >
+              <span class="exercise-toggle">▾</span>
+            </div>
+            <div class="exercise-content">
+              <p>
+                Antes de construir nada, necesitas entender el problema real.
+              </p>
+              <ul>
+                <li>
+                  Diseña un plan de research de 2 semanas con los métodos que
+                  usarías, la cantidad de usuarios a entrevistar, y los
+                  segmentos a incluir.
+                </li>
+                <li>
+                  Escribe una guía de entrevista completa de 45 minutos para el
+                  usuario objetivo.
+                </li>
+                <li>
+                  Define 5 hipótesis que quieres validar o refutar en esta fase.
+                </li>
+                <li>
+                  ¿Qué fuentes de datos secundarios consultarías antes de las
+                  entrevistas?
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="exercise-box">
+            <div class="exercise-header" onclick="toggleExercise(this)">
+              <span class="exercise-tag tag-advanced">Proyecto</span>
+              <span class="exercise-title"
+                >Ejercicio 1.2: Síntesis del research</span
+              >
+              <span class="exercise-toggle">▾</span>
+            </div>
+            <div class="exercise-content">
+              <p>
+                Imagina que entrevistaste a 12 jóvenes y encontraste estos
+                patrones recurrentes:
+              </p>
+              <ul>
+                <li>"No sé qué poner en experiencia porque nunca trabajé"</li>
+                <li>
+                  "El CV que hice con Word se ve horrible comparado con los que
+                  veo en LinkedIn"
+                </li>
+                <li>
+                  "No sé si lo que pongo está bien o si alguien va a querer
+                  contratarme"
+                </li>
+                <li>
+                  "Me da vergüenza enviar mi CV porque siento que no tengo nada"
+                </li>
+                <li>
+                  "Una vez me dijeron que tenía un error de ortografía y no me
+                  llamaron"
+                </li>
+              </ul>
+              <p>
+                A partir de estos insights: construye una persona principal, un
+                mapa de empatía, identifica los 3 problemas más urgentes y
+                formula un problem statement para cada uno.
+              </p>
+            </div>
+          </div>
+
+          <h2>Fase 2: Estrategia y definición</h2>
+          <div class="exercise-box">
+            <div class="exercise-header" onclick="toggleExercise(this)">
+              <span class="exercise-tag tag-advanced">Proyecto</span>
+              <span class="exercise-title"
+                >Ejercicio 2.1: Estrategia de producto</span
+              >
+              <span class="exercise-toggle">▾</span>
+            </div>
+            <div class="exercise-content">
+              <ul>
+                <li>
+                  Define la visión de PrimerPaso para los próximos 3 años.
+                </li>
+                <li>Escribe el enunciado de positioning completo.</li>
+                <li>
+                  ¿Qué "trabajo" (JTBD) contrata el usuario al usar PrimerPaso?
+                </li>
+                <li>
+                  ¿Qué moat buscarás construir y en qué horizonte temporal?
+                </li>
+                <li>
+                  ¿Cuáles son las 3 apuestas estratégicas más importantes para
+                  los primeros 6 meses?
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <h2>Fase 3: Priorización y roadmap</h2>
+          <div class="exercise-box">
+            <div class="exercise-header" onclick="toggleExercise(this)">
+              <span class="exercise-tag tag-advanced">Proyecto</span>
+              <span class="exercise-title"
+                >Ejercicio 3.1: MVP y priorización</span
+              >
+              <span class="exercise-toggle">▾</span>
+            </div>
+            <div class="exercise-content">
+              <p>
+                El equipo generó las siguientes ideas de funcionalidades en el
+                brainstorming:
+              </p>
+              <ul>
+                <li>Constructor de CV con plantillas profesionales</li>
+                <li>Revisión automática de ortografía y gramática</li>
+                <li>Sugerencias de habilidades según el puesto deseado</li>
+                <li>Simulador de carta de presentación con IA</li>
+                <li>Conexión con búsquedas de empleo activas</li>
+                <li>Feedback de reclutadores reales (marketplace)</li>
+                <li>Compartir el CV por link único</li>
+                <li>Análisis de compatibilidad con una oferta de trabajo</li>
+                <li>Comunidad de usuarios para soporte mutuo</li>
+              </ul>
+              <p>
+                Con 3 meses de runway y 2 ingenieros: define el MVP usando
+                MoSCoW. Justifica cada decisión conectándola con el problema del
+                usuario. Construye el roadmap Now/Next/Later para los primeros 6
+                meses.
+              </p>
+            </div>
+          </div>
+
+          <h2>Fase 4: Métricas y OKRs</h2>
+          <div class="exercise-box">
+            <div class="exercise-header" onclick="toggleExercise(this)">
+              <span class="exercise-tag tag-advanced">Proyecto</span>
+              <span class="exercise-title"
+                >Ejercicio 4.1: Sistema de métricas</span
+              >
+              <span class="exercise-toggle">▾</span>
+            </div>
+            <div class="exercise-content">
+              <ul>
+                <li>
+                  Define la North Star Metric de PrimerPaso. Justifica tu
+                  elección.
+                </li>
+                <li>
+                  Aplica AARRR: ¿cuál sería la métrica más crítica en cada etapa
+                  para este producto específico?
+                </li>
+                <li>
+                  Diseña los OKRs del primer trimestre (objetivo de aprendizaje)
+                  y el segundo trimestre (objetivo de crecimiento).
+                </li>
+                <li>
+                  ¿Qué definirías como "éxito" al final del MVP en 90 días?
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <h2>Fase 5: Lanzamiento e iteración</h2>
+          <div class="exercise-box">
+            <div class="exercise-header" onclick="toggleExercise(this)">
+              <span class="exercise-tag tag-advanced">Proyecto</span>
+              <span class="exercise-title"
+                >Ejercicio 5.1: Plan de lanzamiento y aprendizaje</span
+              >
+              <span class="exercise-toggle">▾</span>
+            </div>
+            <div class="exercise-content">
+              <ul>
+                <li>
+                  Diseña la estrategia GTM para el lanzamiento del MVP. ¿A
+                  quién, cómo y por qué canales?
+                </li>
+                <li>
+                  Define el plan de feedback post-lanzamiento: ¿cómo
+                  recolectarás aprendizajes cualitativos y cuantitativos en las
+                  primeras 4 semanas?
+                </li>
+                <li>
+                  Define 3 señales que te indicarían que hay que pivotar en la
+                  dirección del producto.
+                </li>
+                <li>
+                  Define 3 señales que te indicarían que el producto está en el
+                  camino correcto y vale la pena acelerar.
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="summary-box">
+            <div class="sum-label">Reflexión final del proyecto</div>
+            <p>
+              Este proyecto integrador simuló el ciclo completo de Product
+              Management: desde la ambigüedad inicial ("una app de CV") hasta la
+              definición estratégica, el MVP priorizado, el sistema de métricas
+              y el plan de lanzamiento. Cada decisión debería poder conectarse
+              con evidencia del usuario y con objetivos de negocio claros.
+            </p>
+            <p>
+              La marca de un PM senior no es que todas sus decisiones sean
+              correctas —eso es imposible en entornos de alta incertidumbre—
+              sino que todas sus decisiones sean razonadas, trazables y
+              revisables a la luz de nueva evidencia.
+            </p>
+          </div>
+
+          <div class="module-nav">
+            <button class="module-nav-btn" onclick="showSection('m13')">
+              <div class="nav-dir">← Anterior</div>
+              <div class="nav-title">Liderazgo sin autoridad</div>
+            </button>
+            <button
+              class="module-nav-btn next"
+              onclick="showSection('entrevista')"
+            >
+              <div class="nav-dir">Siguiente →</div>
+              <div class="nav-title">Simulador de entrevista</div>
+            </button>
+          </div>
+        </section>
+
+        <!-- SIMULADOR DE ENTREVISTA -->
+        <section class="section" id="entrevista">
+          <h1 class="section-title">Simulador de entrevista</h1>
+          <p class="section-sub">
+            Preguntas reales de entrevistas para PM, casos de producto,
+            ejercicios de pensamiento crítico y resoluciones explicadas.
+          </p>
+
+          <h2>Estructura de la entrevista para PM</h2>
+          <p>
+            Las entrevistas para Product Manager generalmente tienen cuatro
+            componentes que pueden combinarse de distintas formas según la
+            empresa:
+          </p>
+          <ul>
+            <li>
+              <strong>Preguntas conductuales (behavioral):</strong> experiencias
+              pasadas que demuestran competencias clave
+            </li>
+            <li>
+              <strong>Casos de producto (product sense):</strong> diseñar o
+              mejorar un producto en tiempo real
+            </li>
+            <li>
+              <strong>Casos analíticos (analytical):</strong> diagnosticar un
+              problema de negocio con datos
+            </li>
+            <li>
+              <strong>Preguntas de estrategia:</strong> visión de mercado,
+              competencia, oportunidades
+            </li>
+          </ul>
+
+          <h2>Preguntas conductuales frecuentes</h2>
+          <div class="framework-box">
+            <div class="fw-label">Framework</div>
+            <h4>Método STAR para respuestas conductuales</h4>
+            <p>
+              <strong>Situation:</strong> contexto breve de la situación.
+              <strong>Task:</strong> cuál era tu responsabilidad específica.
+              <strong>Action:</strong> qué acciones tomaste exactamente (en
+              primera persona). <strong>Result:</strong> cuáles fueron los
+              resultados medibles. El error más común es quedarse en Situation y
+              Task sin profundizar en Action y Result.
+            </p>
+          </div>
+
+          <div class="question-list">
+            <div class="question-item">
+              <span class="question-num">B01</span> Cuéntame sobre un producto
+              que hayas gestionado. ¿Cuál fue tu mayor aprendizaje?
+            </div>
+            <div class="question-item">
+              <span class="question-num">B02</span> Describe una situación donde
+              tuviste que decir "no" a una petición importante de un
+              stakeholder. ¿Cómo lo manejaste?
+            </div>
+            <div class="question-item">
+              <span class="question-num">B03</span> ¿Cómo has tomado decisiones
+              de priorización cuando tenías información incompleta?
+            </div>
+            <div class="question-item">
+              <span class="question-num">B04</span> Cuéntame de un fracaso de
+              producto. ¿Qué salió mal y qué cambiarías?
+            </div>
+            <div class="question-item">
+              <span class="question-num">B05</span> ¿Cómo has influido en un
+              equipo de ingeniería para priorizar algo que ellos no querían
+              hacer?
+            </div>
+            <div class="question-item">
+              <span class="question-num">B06</span> ¿Cómo defines el éxito de un
+              producto? Dame un ejemplo concreto.
+            </div>
+            <div class="question-item">
+              <span class="question-num">B07</span> Describe cómo has manejado
+              el conflicto entre lo que los usuarios pedían y lo que el negocio
+              necesitaba.
+            </div>
+            <div class="question-item">
+              <span class="question-num">B08</span> ¿Cómo has construido
+              relaciones de confianza con equipos de ingeniería y diseño?
+            </div>
+          </div>
+
+          <h2>Casos de producto</h2>
+          <h3>Framework para resolver casos de producto</h3>
+          <div class="framework-box">
+            <div class="fw-label">Framework</div>
+            <h4>Estructura para casos de diseño de producto</h4>
+            <ol>
+              <li>
+                <strong>Clarificar y acotar:</strong> definir el producto, el
+                usuario y los objetivos antes de empezar
+              </li>
+              <li>
+                <strong>Identificar usuarios:</strong> segmentar y elegir el
+                usuario principal para el análisis
+              </li>
+              <li>
+                <strong>Definir necesidades:</strong> para el usuario elegido,
+                ¿cuáles son sus trabajos, frustraciones y motivaciones?
+              </li>
+              <li>
+                <strong>Priorizar problemas:</strong> con criterios explícitos,
+                ¿cuál es el problema más importante a resolver?
+              </li>
+              <li>
+                <strong>Generar soluciones:</strong> al menos 3 ideas distintas
+              </li>
+              <li>
+                <strong>Priorizar soluciones:</strong> evaluar con impacto,
+                esfuerzo y riesgo
+              </li>
+              <li>
+                <strong>Definir métricas de éxito:</strong> ¿cómo sabrías que la
+                solución funciona?
+              </li>
+              <li>
+                <strong>Riesgos y consideraciones:</strong> qué podría salir mal
+              </li>
+            </ol>
+          </div>
+
+          <h2>Casos prácticos para practicar</h2>
+          <div class="exercise-box">
+            <div class="exercise-header" onclick="toggleExercise(this)">
+              <span class="exercise-tag tag-advanced">Caso</span>
+              <span class="exercise-title"
+                >Caso 1: Mejorar Instagram para creadores</span
+              >
+              <span class="exercise-toggle">▾</span>
+            </div>
+            <div class="exercise-content">
+              <p>
+                <strong>Enunciado:</strong> "Eres PM de Instagram. ¿Cómo
+                mejorarías el producto para los creadores de contenido?"
+              </p>
+              <p><strong>Guía de resolución:</strong></p>
+              <ul>
+                <li>
+                  Primero clarifica: ¿qué tipo de creadores? (nano, micro,
+                  macro), ¿qué objetivos tiene Instagram (ingresos, retención de
+                  creadores, tiempo en plataforma)?
+                </li>
+                <li>
+                  Segmenta creadores: los que recién empiezan tienen necesidades
+                  muy distintas a los que ya tienen 100k seguidores
+                </li>
+                <li>
+                  Elige un segmento: creadores emergentes (1k-50k seguidores)
+                  que quieren profesionalizar su actividad pero no tienen
+                  monetización
+                </li>
+                <li>
+                  Problema principal: no saben si su contenido está funcionando
+                  ni cómo mejorar porque los analytics son básicos
+                </li>
+                <li>
+                  Soluciones posibles: (a) analytics avanzados con benchmarks de
+                  industria, (b) recomendaciones personalizadas de mejora, (c)
+                  herramientas de planificación de contenido integradas
+                </li>
+                <li>
+                  Métrica de éxito: tiempo de uso semanal de herramientas de
+                  creadores, retención de cuentas de creadores a 6 meses
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="exercise-box">
+            <div class="exercise-header" onclick="toggleExercise(this)">
+              <span class="exercise-tag tag-advanced">Caso</span>
+              <span class="exercise-title"
+                >Caso 2: La métrica cayó — diagnóstico analítico</span
+              >
+              <span class="exercise-toggle">▾</span>
+            </div>
+            <div class="exercise-content">
+              <p>
+                <strong>Enunciado:</strong> "La tasa de conversión de free a
+                pago de tu app SaaS cayó un 30% la semana pasada. ¿Cómo lo
+                investigas?"
+              </p>
+              <p><strong>Guía de resolución:</strong></p>
+              <ul>
+                <li>
+                  Primero validar que el dato es correcto: ¿hay un problema de
+                  tracking? ¿El dato de la semana anterior era atípicamente
+                  alto?
+                </li>
+                <li>
+                  Aislar la variable temporal: ¿cuándo exactamente empezó la
+                  caída? ¿Coincide con algún despliegue, campaña o evento
+                  externo?
+                </li>
+                <li>
+                  Segmentar la caída: ¿es en todos los canales de adquisición o
+                  en uno? ¿En todos los planes de precio o en uno? ¿En todos los
+                  geografías o en una?
+                </li>
+                <li>
+                  Hipótesis técnicas: ¿hay un bug en el flujo de pago? ¿Cambió
+                  algo en el onboarding que afecta la activación?
+                </li>
+                <li>
+                  Hipótesis de negocio: ¿la competencia lanzó algo? ¿Hubo
+                  cobertura negativa?
+                </li>
+                <li>
+                  Próximos pasos: según la hipótesis más probable, definir el
+                  experimento que la valida en 24-48 horas
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="exercise-box">
+            <div class="exercise-header" onclick="toggleExercise(this)">
+              <span class="exercise-tag tag-advanced">Caso</span>
+              <span class="exercise-title"
+                >Caso 3: Diseña un producto para adultos mayores</span
+              >
+              <span class="exercise-toggle">▾</span>
+            </div>
+            <div class="exercise-content">
+              <p>
+                <strong>Enunciado:</strong> "Diseña una aplicación móvil para
+                adultos mayores de 70 años que quieren mantenerse conectados con
+                sus familias."
+              </p>
+              <p><strong>Guía de resolución:</strong></p>
+              <ul>
+                <li>
+                  Clarificar: ¿qué significa "conectados"? ¿Cuál es el modelo de
+                  negocio? ¿Quién paga (el adulto mayor o la familia)?
+                </li>
+                <li>
+                  Insight clave del usuario: el problema no es la tecnología, es
+                  el miedo a parecer torpe frente a los nietos o ser una carga
+                  para los hijos
+                </li>
+                <li>
+                  JTBD: "ayúdame a sentir que estoy presente en la vida de mi
+                  familia sin tener que pedir ayuda cada vez"
+                </li>
+                <li>
+                  Principios de diseño: fuente grande, pasos mínimos, errores
+                  recuperables, no vocabulario técnico
+                </li>
+                <li>
+                  Solución: interfaz simplificada de 4 acciones (llamar, foto
+                  compartida, recordatorio de cumpleaños, "estoy bien" con un
+                  toque)
+                </li>
+                <li>
+                  Diferenciador: la familia puede personalizar la interfaz del
+                  adulto mayor remotamente, sin que éste necesite configurar
+                  nada
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <h2>Preguntas de pensamiento crítico y estrategia</h2>
+          <div class="question-list">
+            <div class="question-item">
+              <span class="question-num">E01</span> ¿Cuál es tu producto
+              favorito y por qué? ¿Cómo lo mejorarías?
+            </div>
+            <div class="question-item">
+              <span class="question-num">E02</span> ¿Cómo decidirías si
+              construir o comprar una funcionalidad clave?
+            </div>
+            <div class="question-item">
+              <span class="question-num">E03</span> ¿Cómo balanceas deuda
+              técnica vs. nuevas funcionalidades en el backlog?
+            </div>
+            <div class="question-item">
+              <span class="question-num">E04</span> Si tuvieras que eliminar el
+              50% del backlog hoy, ¿cómo lo harías?
+            </div>
+            <div class="question-item">
+              <span class="question-num">E05</span> ¿Qué hace a un equipo de
+              producto realmente efectivo? ¿Cuál es el rol del PM?
+            </div>
+            <div class="question-item">
+              <span class="question-num">E06</span> Estima cuántos PMs trabajan
+              en Argentina hoy. Explica tu razonamiento.
+            </div>
+            <div class="question-item">
+              <span class="question-num">E07</span> ¿Cómo manejarías una
+              situación donde los datos dicen una cosa y tu intuición dice otra?
+            </div>
+            <div class="question-item">
+              <span class="question-num">E08</span> ¿Cómo sabrías si has
+              alcanzado el product-market fit?
+            </div>
+            <div class="question-item">
+              <span class="question-num">E09</span> ¿Qué preguntas harías en los
+              primeros 30 días como PM en una empresa nueva?
+            </div>
+            <div class="question-item">
+              <span class="question-num">E10</span> ¿Cómo priorizas entre un
+              cliente que paga mucho y pide una funcionalidad vs. una mejora que
+              beneficia a muchos usuarios pequeños?
+            </div>
+          </div>
+
+          <div class="summary-box">
+            <div class="sum-label">Consejo final para entrevistas</div>
+            <p>
+              El evaluador no busca la respuesta "correcta" —en producto rara
+              vez hay una sola— sino el proceso de razonamiento. Piensa en voz
+              alta, clarifica antes de resolver, admite lo que no sabes y
+              muestra cómo lo descubrirías. Los mejores candidatos a PM son los
+              que demuestran curiosidad genuina, estructuran el caos con
+              elegancia y aterrizan siempre en algo concreto y accionable.
+            </p>
+            <p>
+              Practica cada caso en voz alta, cronometrado (20-25 minutos),
+              frente a otro estudiante o grabándote. El desempeño verbal bajo
+              presión es una habilidad distinta a la comprensión escrita y
+              requiere práctica específica.
+            </p>
+          </div>
+
+          <div class="module-nav">
+            <button class="module-nav-btn" onclick="showSection('proyecto')">
+              <div class="nav-dir">← Anterior</div>
+              <div class="nav-title">Proyecto integrador</div>
+            </button>
+            <div></div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <button id="back-top" onclick="scrollToTop()" aria-label="Volver arriba">
+      ↑
+    </button>
+
+    <script src="script.js"></script>
+  </body>
+</html>
